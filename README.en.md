@@ -274,7 +274,7 @@ HuLa is an instant messaging system built with Tauri, Vite 7, Vue 3, and TypeScr
 
 ### Infistar.cc
 
-<a href="https://infistar.cc/register?aff=R5GA55AM&ref_source=link"><img src="preview/infistar-banner-en.jpg" alt="HuLa × Infistar.cc" width="100%" /></a>
+<a href="https://infistar.cc/register?aff=R5GA55AM&ref_source=link"><img src="preview/infistar-en.png" alt="HuLa × Infistar.cc" width="100%" /></a>
 
 <p align="center"><strong>Claude, GPT, Gemini, Grok, DeepSeek &amp; more with one key, at a fraction of official prices</strong><br />
 💥 Up to 99% off　·　✅ 100% genuine official models　·　⚡ 1,000+ routes with automatic failover<br />

@@ -282,7 +282,7 @@ HuLa 是一款基于 Tauri、Vite 7、Vue 3 和 TypeScript 构建的即时通讯
 
 ### Infistar.cc
 
-<a href="https://infistar.cc/register?aff=R5GA55AM&ref_source=link"><img src="preview/infistar-banner-zh.jpg" alt="HuLa × Infistar.cc 无限星河" width="100%" /></a>
+<a href="https://infistar.cc/register?aff=R5GA55AM&ref_source=link"><img src="preview/infistar-zh.png" alt="HuLa × Infistar.cc 无限星河" width="100%" /></a>
 
 <p align="center"><strong>Claude、GPT、Gemini、Grok、DeepSeek 等，一个 Key，官方价的零头</strong><br />
 💥 低至官方 0.1 折，省 99%　·　✅ 官方纯血模型　·　⚡ 上千线路自动切换<br />
