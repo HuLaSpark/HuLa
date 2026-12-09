@@ -1,0 +1,193 @@
+{
+  "button": {
+    "login": {
+      "default": "تسجيل الدخول",
+      "network_error": "خطأ في الشبكة"
+    },
+    "qr_code": "رمز QR",
+    "cancel_login": "إلغاء",
+    "remove_account": "إزالة"
+  },
+  "input": {
+    "account": {
+      "placeholder": "البريد الإلكتروني / معرّف HuLa"
+    },
+    "pass": {
+      "placeholder": "أدخل كلمة مرور HuLa"
+    }
+  },
+  "option": {
+    "more": "خيارات أخرى",
+    "items": {
+      "forget": "نسيت كلمة المرور",
+      "network_setting": "إعدادات الشبكة"
+    }
+  },
+  "term": {
+    "checkout": {
+      "text1": "أوافق على",
+      "text2": " شروط الخدمة ",
+      "text3": " و ",
+      "text4": "سياسة الخصوصية"
+    }
+  },
+  "auth_way": {
+    "acc_pss": "تسجيل الدخول بالحساب وكلمة المرور"
+  },
+  "register": "إنشاء حساب",
+  "third_party": {
+    "title": "تسجيل الدخول / إنشاء حساب عبر OAuth",
+    "gitee": "تسجيل الدخول عبر Gitee",
+    "github": "تسجيل الدخول عبر GitHub",
+    "gitcode": "تسجيل الدخول عبر GitCode"
+  },
+  "qr_code_expired": "انتهت صلاحية رمز QR",
+  "qr_code_expired_hint": "يُرجى المحاولة لاحقًا",
+  "qr_code_scan_hint": "يُرجى استخدام تطبيق HuLa لمسح رمز QR",
+  "qr_code_gen_fail_hint": "تعذّر إنشاء رمز QR",
+  "qr_code_scan_success_hint": "تم المسح بنجاح، في انتظار التفويض",
+  "wait_auth_hint": "في انتظار التفويض...",
+  "login_success": "تم تسجيل الدخول بنجاح",
+  "fetch_user_fail": "تعذّر جلب معلومات المستخدم",
+  "refreshing": "جارٍ التحديث...",
+  "loading": "جارٍ التحميل...",
+  "scan_qr_code_fail": "تعذّر مسح رمز QR",
+  "status": {
+    "logging_in": "جارٍ تسجيل الدخول...",
+    "success_redirect": "جارٍ التحويل...",
+    "service_disconnected": "انقطع الاتصال بالخدمة"
+  },
+  "qr": {
+    "overlay": {
+      "success": "تم تسجيل الدخول بنجاح",
+      "error": "تعذّر مسح رمز QR",
+      "auth": "تم المسح، في انتظار التفويض",
+      "expired": "انتهت صلاحية رمز QR",
+      "fetch_failed": "تم تسجيل الدخول، لكن تعذّر جلب معلومات المستخدم",
+      "generate_fail": "تعذّر إنشاء رمز QR",
+      "general_error": "حدث خطأ ما",
+      "refreshing": "جارٍ التحديث..."
+    },
+    "load_text": {
+      "loading": "جارٍ التحميل...",
+      "refreshing": "جارٍ التحديث...",
+      "scan_hint": "امسح الرمز باستخدام تطبيق HuLa",
+      "login": "جارٍ تسجيل الدخول...",
+      "retry": "يُرجى المحاولة لاحقًا",
+      "auth_pending": "في انتظار التفويض..."
+    },
+    "actions": {
+      "account_login": "تسجيل الدخول بكلمة المرور",
+      "register": "إنشاء حساب",
+      "register_title": "إنشاء حساب"
+    }
+  },
+  "guide": {
+    "welcome": {
+      "title": "🎉 مرحبًا بك في HuLa",
+      "desc": "بُني HuLa باستخدام Tauri، ويدعم أنظمة Windows و macOS و Linux و iOS و Android"
+    },
+    "privacy": {
+      "title": "🤔 سياسة الخصوصية وشروط الخدمة",
+      "desc": "يُرجى الاطلاع أولًا على سياسة الخصوصية وشروط الخدمة الخاصة بـ HuLa"
+    },
+    "network": {
+      "title": "⚙️ إعدادات الشبكة",
+      "desc": "يتيح HuLa استخدام خوادم مخصصة بدلًا من الخادم الرسمي"
+    },
+    "register": {
+      "title": "🤓 كيفية تسجيل الدخول",
+      "desc": "أنشئ حسابًا وأكمل ملفك الشخصي قبل استخدام HuLa"
+    },
+    "actions": {
+      "next": "التالي",
+      "prev": "رجوع",
+      "done": "تم",
+      "progress": "{current}/{total}"
+    }
+  },
+  "network": {
+    "title": "إعدادات الشبكة",
+    "tabs": {
+      "api": "API",
+      "ws": "WebSocket"
+    },
+    "fields": {
+      "type": "النوع",
+      "host": "عنوان IP أو النطاق",
+      "port": "المنفذ",
+      "suffix": "اللاحقة"
+    },
+    "placeholder": {
+      "host": "127.0.0.1 أو hulaspark.com",
+      "port": "443",
+      "api_suffix": "api",
+      "ws_suffix": "websocket"
+    },
+    "api": {
+      "options": {
+        "none": "معطّل (استخدام الخادم الرسمي)",
+        "http": "HTTP",
+        "https": "HTTPS"
+      }
+    },
+    "ws": {
+      "options": {
+        "none": "معطّل (استخدام الخادم الرسمي)",
+        "ws": "WS",
+        "wss": "WSS"
+      }
+    },
+    "actions": {
+      "save": "حفظ",
+      "back": "رجوع"
+    },
+    "messages": {
+      "incomplete": "يُرجى إكمال جميع حقول الشبكة المطلوبة",
+      "save_success": "تم حفظ إعدادات الشبكة",
+      "save_failed": "تعذّر حفظ إعدادات الشبكة: {error}"
+    }
+  },
+  "mobile": {
+    "welcome_title": "أهلًا بك",
+    "tabs": {
+      "login": "تسجيل الدخول",
+      "register": "إنشاء حساب"
+    },
+    "forget_code": "نسيت",
+    "btn": {
+      "login": "تسجيل الدخول"
+    },
+    "input": {
+      "account_placeholder": "أدخل حساب HuLa",
+      "code_placeholder": "أدخل كلمة المرور"
+    },
+    "register": {
+      "input": {
+        "nickname": "الاسم المستعار",
+        "password": "كلمة المرور",
+        "confirm_password": "تأكيد كلمة المرور",
+        "email": "البريد الإلكتروني",
+        "email_verification_code": "أدخل رمز التحقق من البريد الإلكتروني"
+      },
+      "btn": {
+        "register": "إنشاء حساب",
+        "next": "التالي",
+        "send_email_code": "إرسال الرمز",
+        "resend_in": "إعادة الإرسال بعد {seconds} ث"
+      },
+      "pass_validate_info": {
+        "minlength": "{len} أحرف على الأقل",
+        "valid_characters": "يتكون من أحرف إنجليزية وأرقام",
+        "must_special_char": "يجب أن تحتوي على رمز خاص"
+      }
+    },
+    "email_invalid": "البريد الإلكتروني غير صالح.",
+    "code_sent_email": "تم إرسال رمز التحقق. يُرجى مراجعة بريدك الإلكتروني.",
+    "code_send_failed_with_reason": "تعذّر إرسال رمز التحقق: {reason}",
+    "code_send_failed_retry": "تعذّر إرسال رمز التحقق. يُرجى المحاولة لاحقًا.",
+    "complete_info_before_register": "يُرجى إكمال معلوماتك قبل إنشاء الحساب.",
+    "register_success": "تم إنشاء الحساب بنجاح.",
+    "register_fail": "تعذّر إنشاء الحساب."
+  }
+}

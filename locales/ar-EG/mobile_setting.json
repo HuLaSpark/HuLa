@@ -1,0 +1,14 @@
+{
+  "title": "الإعدادات",
+  "silent_label": "الإشعارات",
+  "nickname": "الاسم المستعار",
+  "theme": "السمة",
+  "language": "اللغة",
+  "button": {
+    "logout": "تسجيل الخروج"
+  },
+  "themes": {
+    "dark": "داكن",
+    "light": "فاتح"
+  }
+}
