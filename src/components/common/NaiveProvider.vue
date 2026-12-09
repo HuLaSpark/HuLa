@@ -22,7 +22,9 @@
 <script setup lang="ts">
 import { getCurrentWebviewWindow } from '@tauri-apps/api/webviewWindow'
 import {
+  arDZ,
   darkTheme,
+  dateArDZ,
   dateEnUS,
   dateEsAR,
   dateKoKR,
@@ -62,7 +64,9 @@ const naiveLocaleMap: Record<string, NaiveLocalePack> = {
   'ko-KR': { locale: koKR, dateLocale: dateKoKR },
   ko: { locale: koKR, dateLocale: dateKoKR },
   'es-ES': { locale: esAR, dateLocale: dateEsAR },
-  es: { locale: esAR, dateLocale: dateEsAR }
+  es: { locale: esAR, dateLocale: dateEsAR },
+  'ar-EG': { locale: arDZ, dateLocale: dateArDZ },
+  ar: { locale: arDZ, dateLocale: dateArDZ }
 }
 
 const defaultNaiveLocalePack = naiveLocaleMap['zh-CN']

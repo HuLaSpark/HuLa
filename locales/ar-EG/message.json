@@ -1,0 +1,277 @@
+{
+  "file": {
+    "unknown_file": "ملف غير معروف",
+    "unknown_error": "خطأ غير معروف",
+    "status": {
+      "downloaded": "تم التنزيل",
+      "not_downloaded": "لم يُنزَّل"
+    },
+    "toast": {
+      "missing_local": "تعذّر العثور على الملف المحلي. يُرجى تنزيله أولًا.",
+      "reveal_fail": "تعذّر عرض الملف في المجلد",
+      "open_fail_hint": "تعذّر فتح الملف أو عرضه. يُرجى تحديد موقعه يدويًا في مدير الملفات.",
+      "download_open_fail": "تم تنزيل الملف، لكن تعذّر فتحه أو عرضه. يُرجى العثور عليه يدويًا في مدير الملفات.",
+      "download_failed": "تعذّر تنزيل الملف: {reason}"
+    }
+  },
+  "video": {
+    "unknown_video": "ملف فيديو",
+    "uploading": "جارٍ رفع الفيديو... {progress}%",
+    "opening": "جارٍ فتح الفيديو..."
+  },
+  "file_upload": {
+    "title": "إرسال الملفات",
+    "cancel": "إلغاء",
+    "send": "إرسال ({count})"
+  },
+  "file_upload_progress": {
+    "uploading_with_name": "جارٍ الرفع: {name}",
+    "uploading": "جارٍ رفع الملفات",
+    "preparing": "جارٍ تحضير الرفع",
+    "completed_failed": "اكتمل الرفع (تعذّر {count} منها)",
+    "completed": "اكتمل الرفع"
+  },
+  "voice_recorder": {
+    "tap_prefix": "اضغط",
+    "tap_suffix": "للتحدث",
+    "recording": "جارٍ التسجيل",
+    "processing": "جارٍ معالجة الصوت",
+    "error": "تعذّر التسجيل"
+  },
+  "call_window": {
+    "incoming": "مكالمة واردة",
+    "video_call": "مكالمة فيديو",
+    "voice_call": "مكالمة صوتية",
+    "unknown_user": "مستخدم غير معروف",
+    "status": {
+      "calling": "جارٍ الاتصال",
+      "ongoing": "في المكالمة",
+      "ended": "انتهت المكالمة",
+      "preparing": "جارٍ التحضير"
+    },
+    "mic_on": "تشغيل الميكروفون",
+    "mic_off": "إيقاف الميكروفون",
+    "speaker_on": "تشغيل مكبر الصوت",
+    "speaker_off": "إيقاف مكبر الصوت",
+    "camera_disable": "إيقاف الكاميرا",
+    "camera_enable": "تشغيل الكاميرا",
+    "hangup": "إنهاء المكالمة"
+  },
+  "permission": {
+    "mic": {
+      "title": "إذن الميكروفون",
+      "denied": "تم رفض إذن الميكروفون. يُرجى تفعيله من إعدادات النظام ثم إعادة المحاولة",
+      "unavailable": "لم يُرصد أي ميكروفون"
+    },
+    "camera": {
+      "title": "إذن الكاميرا",
+      "denied": "تم رفض إذن الكاميرا. يُرجى تفعيله من إعدادات النظام ثم إعادة المحاولة",
+      "unavailable": "لم يُرصد أي كاميرا"
+    },
+    "open_settings": "فتح إعدادات النظام",
+    "retry": "إعادة المحاولة",
+    "hangup": "إنهاء المكالمة",
+    "requesting": "جارٍ طلب إذن الجهاز..."
+  },
+  "friend_verify": {
+    "title": "طلب إضافة صديق",
+    "account": "الحساب: {account}",
+    "placeholder": "اكتب لهم رسالة...",
+    "send_btn": "إضافة صديق",
+    "toast_success": "تم إرسال طلب الصداقة",
+    "default_msg": "أنا {name}"
+  },
+  "group_verify": {
+    "title": "طلب الانضمام إلى مجموعة",
+    "account": "معرّف المجموعة: {account}",
+    "placeholder": "أدخل رسالة التحقق",
+    "send_btn": "طلب الانضمام",
+    "toast_success": "تم إرسال طلب الانضمام إلى المجموعة",
+    "default_msg": "أنا {name}"
+  },
+  "message_list": {
+    "sync_loading": "جارٍ مزامنة الرسائل",
+    "official_popover": "مجموعة رسمية",
+    "bot_popover": "مساعد HuLa",
+    "mention_tag": "[أشار إليّ]",
+    "shield_group": "لقد حظرت هذه المجموعة",
+    "shield_user": "لقد حظرت هذا المستخدم",
+    "empty_description": "ابدأ المحادثة مع أصدقائك!",
+    "empty_action": "البحث عن أصدقاء",
+    "default_last_msg": "مرحبًا بك في HuLa"
+  },
+  "message_menu": {
+    "pin_success": "تم التثبيت",
+    "unpin_success": "تم إلغاء التثبيت",
+    "pin_fail": "تعذّر التثبيت",
+    "unpin_fail": "تعذّر إلغاء التثبيت",
+    "copy_success": "تم نسخ {account}",
+    "shield_success": "تم حظر الرسائل",
+    "unshield_success": "تم إلغاء الحظر",
+    "delete_friend_success": "تم حذف الصديق",
+    "cannot_dissolve_channel": "تعذّر حلّ القناة",
+    "cannot_quit_channel": "تعذّر مغادرة القناة",
+    "dissolve_group_success": "تم حلّ المجموعة",
+    "quit_group_success": "تمت مغادرة المجموعة",
+    "notification_allowed": "تم تفعيل الإشعارات",
+    "notification_silent": "الاستقبال بصمت"
+  },
+  "image_viewer": {
+    "zoom_out": "تصغير",
+    "zoom_in": "تكبير",
+    "rotate_left": "تدوير عكس اتجاه عقارب الساعة",
+    "rotate_right": "تدوير باتجاه عقارب الساعة",
+    "reset": "إعادة التعيين",
+    "save_as": "حفظ باسم",
+    "first_image": "هذه أول صورة",
+    "last_image": "هذه آخر صورة بالفعل",
+    "filter_name": "صورة"
+  },
+  "video_viewer": {
+    "previous_video": "الفيديو السابق",
+    "next_video": "الفيديو التالي",
+    "play": "تشغيل",
+    "pause": "إيقاف مؤقت",
+    "mute": "كتم الصوت",
+    "unmute": "إلغاء كتم الصوت",
+    "tip_playing_index": "جارٍ تشغيل الفيديو رقم {index}",
+    "tip_playing_previous": "جارٍ تشغيل الفيديو السابق",
+    "tip_first": "هذا هو الفيديو الأول",
+    "tip_playing_next": "جارٍ تشغيل الفيديو التالي",
+    "tip_last": "هذا هو الفيديو الأخير"
+  },
+  "screenshot": {
+    "border_radius": "نصف القطر",
+    "redo": "إعادة",
+    "undo": "تراجع",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "tool_rect": "مستطيل",
+    "tool_circle": "دائرة",
+    "tool_arrow": "سهم",
+    "tool_mosaic": "فسيفساء",
+    "tooltip_drag": "اسحب لضبط التحديد",
+    "tooltip_resize": "اسحب المقابض لتغيير الحجم",
+    "save_success": "تم نسخ لقطة الشاشة إلى الحافظة",
+    "save_failed": "تعذّر حفظ لقطة الشاشة، يُرجى إعادة المحاولة"
+  },
+  "lock_screen": {
+    "title": "قفل الشاشة",
+    "password_label": "كلمة مرور القفل",
+    "password_placeholder": "أدخل كلمة مرور القفل",
+    "confirm_button": "تأكيد",
+    "validation_required": "يُرجى إدخال كلمة مرور القفل",
+    "tip_description": "تطبيق محادثة فورية مفتوح المصدر، مبني بتقنيات حديثة مثل Tauri و Vue 3 و Vite 5 و UnoCSS و TypeScript.",
+    "enter_system_tooltip": "دخول",
+    "unlocking": "جارٍ فتح القفل",
+    "wrong_password": "كلمة المرور غير صحيحة. يُرجى المحاولة مرة أخرى",
+    "toast_empty_password": "يُرجى إدخال كلمة المرور",
+    "return_action": "رجوع",
+    "logout_action": "تسجيل الخروج",
+    "forgot_password": "نسيت كلمة المرور",
+    "enter_system_action": "دخول"
+  },
+  "check_update": {
+    "current_version": "الإصدار الحالي",
+    "new_tag": "جديد",
+    "new_release_date": "تاريخ الإصدار الجديد:",
+    "release_date": "تاريخ الإصدار:",
+    "log_title": "ملاحظات الإصدار",
+    "collapse": "طيّ",
+    "expand": "توسيع",
+    "ignore": "تجاهل",
+    "update_now": "التحديث الآن",
+    "check_now": "التحقق من التحديثات",
+    "downloading": "جارٍ التنزيل...",
+    "update_success": "تم التحديث",
+    "confirm_update": "هل تريد المتابعة بالتحديث؟",
+    "confirm_ignore": "سيؤدي التجاهل إلى إيقاف هذا التذكير، ويمكنك التحديث لاحقًا. هل تريد تأكيد التجاهل؟",
+    "update_error": "تعذّر التحقق من التحديثات، يُرجى المحاولة لاحقًا",
+    "fetch_log_failed": "تعذّر تحميل ملاحظات الإصدار، يُرجى ضبط رمز الوصول ثم إعادة المحاولة",
+    "download_success_toast": "تم تنزيل المثبّت، وسيُثبَّت التحديث ويُعاد تشغيل التطبيق قريبًا",
+    "restart_failed": "تعذّر إعادة التشغيل، يُرجى إعادة التشغيل يدويًا"
+  },
+  "notify": {
+    "new_messages": "رسائل جديدة",
+    "ignore_all": "تجاهل الكل"
+  },
+  "tray": {
+    "online_status_window_title": "حالة الاتصال",
+    "more_status": "المزيد من الحالات",
+    "mute_all": "كتم جميع الأصوات",
+    "unmute_all": "تفعيل جميع الأصوات",
+    "open_main_panel": "فتح اللوحة الرئيسية",
+    "exit": "خروج"
+  },
+  "location": {
+    "modal": {
+      "title": {
+        "map_error": "خطأ في الخريطة",
+        "location_error": "تعذّر تحديد الموقع",
+        "default": "اختيار موقع"
+      },
+      "result": {
+        "map_error_title": "تعذّر تحميل الخريطة",
+        "location_error_title": "تعذّر الحصول على الموقع"
+      },
+      "buttons": {
+        "cancel": "إلغاء",
+        "retry": "إعادة المحاولة",
+        "send": "إرسال الموقع"
+      },
+      "loading": {
+        "locating": "جارٍ تحديد الموقع...",
+        "map": "جارٍ تحميل الخريطة..."
+      },
+      "info": {
+        "current": "الموقع الحالي",
+        "fetching_address": "جارٍ جلب العنوان...",
+        "coordinate": "الإحداثيات: {lat}، {lng}",
+        "unknown_address": "عنوان غير معروف"
+      },
+      "errors": {
+        "missing_api_key": "لم يُضبط مفتاح API لخريطة Tencent",
+        "geocode_failed": "تعذّر جلب العنوان"
+      }
+    },
+    "map": {
+      "marker_current": "الموقع الحالي"
+    },
+    "hook": {
+      "permission_check_failed": "تعذّر التحقق من إذن تحديد الموقع",
+      "unsupported": "تحديد الموقع غير مدعوم في هذا المتصفح",
+      "error_generic": "تعذّر الحصول على الموقع",
+      "permission_denied": "تم رفض إذن الموقع",
+      "position_unavailable": "الموقع غير متاح",
+      "timeout": "انتهت مهلة طلب الموقع"
+    }
+  },
+  "update_window": {
+    "updating": "جارٍ التحديث",
+    "fetch_commit_failed": "تعذّر تحميل ملاحظات الإصدار للإصدار v{version}",
+    "fetch_release_error": "تعذّر جلب معلومات الإصدار",
+    "fetch_release_error_with_reason": "تعذّر جلب معلومات الإصدار: {reason}"
+  },
+  "multi_choose": {
+    "search_placeholder": "بحث في المحادثات",
+    "send_to_separately": "إرسال منفصل إلى",
+    "leave_message_placeholder": "اكتب ملاحظة",
+    "single_forward": "إعادة توجيه فردية",
+    "merge_forward": "إعادة توجيه مجمّعة",
+    "save_to_pc": "حفظ على الجهاز",
+    "delete_action": "حذف",
+    "exit_multi_select": "إنهاء التحديد",
+    "cancel_button": "إلغاء",
+    "send_button": "إرسال",
+    "not_implemented": "غير متوفر بعد",
+    "select_delete_prompt": "يُرجى تحديد الرسائل المراد حذفها",
+    "delete_confirm": "ستختفي الرسائل المحذوفة من سجلّك. هل تريد حذف الرسائل المحددة ({count})؟",
+    "room_missing": "المحادثة الحالية غير معروفة، تعذّر الحذف",
+    "delete_failed_short": "تعذّر حذف الرسالة",
+    "delete_failed_retry": "تعذّر الحذف، يُرجى المحاولة لاحقًا",
+    "delete_success": "تم حذف الرسائل المحددة",
+    "forward_success": "تمت إعادة توجيه الرسائل",
+    "forward_failed": "تعذّرت إعادة التوجيه",
+    "non_text_message": "[رسالة غير نصية]"
+  }
+}

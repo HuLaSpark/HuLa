@@ -63,7 +63,8 @@ const PREFIX_LANG_MAP: Record<string, Locale> = {
   zh: 'zh-CN',
   en: 'en',
   ko: 'ko',
-  es: 'es'
+  es: 'es',
+  ar: 'ar-EG'
 }
 
 // 根据语言前缀映射受支持的 locale，未匹配则回退中文

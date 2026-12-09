@@ -1,0 +1,21 @@
+{
+  "account": "المعرّف",
+  "unlocked_count_park": {
+    "text1": "تم فتح",
+    "text2": "شارات"
+  },
+  "no_medal": "لا توجد أوسمة بعد~",
+  "follower": "المتابِعون",
+  "follow": "المتابَعون",
+  "like": "إعجاب",
+  "edit_profile": "تعديل الملف الشخصي",
+  "remove_user": "إزالة",
+  "add_friend": "إضافة صديق",
+  "open_bot": "فتح المساعد",
+  "chat": "محادثة",
+  "delete_user": {
+    "success": "تم حذف الصديق بنجاح",
+    "failed": "تعذّر حذف الصديق"
+  },
+  "not_found": "لم يتم العثور على أصدقاء"
+}

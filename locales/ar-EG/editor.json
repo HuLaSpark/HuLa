@@ -1,0 +1,22 @@
+{
+  "menu": {
+    "select_all": "تحديد الكل",
+    "save_as": "حفظ باسم",
+    "paste": "لصق",
+    "copy": "نسخ",
+    "cut": "قص"
+  },
+  "send": "إرسال",
+  "placeholder": "الكلمة الطيبة تدفئ القلب، والكلمة الجارحة تجرحه.",
+  "send_or_newline": "{send} للإرسال، {newline} لسطر جديد",
+  "file": "ملف",
+  "image": "صورة",
+  "voice": "صوت",
+  "location": "الموقع",
+  "chat_history": "سجل المحادثة",
+  "screenshot": "لقطة شاشة",
+  "screenshot_hide_curr_window": "إخفاء النافذة أثناء التقاط لقطة الشاشة",
+  "relation": {
+    "not_friends": "لم تعد هناك علاقة صداقة بينكما."
+  }
+}

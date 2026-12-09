@@ -1,0 +1,41 @@
+{
+  "title": "الرسائل",
+  "accept": "قبول",
+  "approved": "تمت الموافقة",
+  "refused": "مرفوض",
+  "agreed": "موافَق عليه",
+  "declined": "مرفوض",
+  "pending": "قيد الانتظار",
+  "ignored": "تم التجاهل",
+  "notification": {
+    "friend": "إشعارات الأصدقاء",
+    "group": "إشعارات المجموعات"
+  },
+  "friend_request_message": "الرسالة: ",
+  "unknown_user": "غير معروف",
+  "empty_require": "لا توجد طلبات صداقة",
+  "empty_group_require": "لا توجد إشعارات لطلبات الانضمام إلى المجموعات",
+  "menu": {
+    "decline": "رفض",
+    "ignore": "تجاهل"
+  },
+  "friend_request_status": {
+    "accepted": "تم قبول طلبك",
+    "verifying": "جارٍ التحقق من دعوتك",
+    "sent": "أرسل طلب صداقة"
+  },
+  "loading": "جارٍ التحميل{tail}",
+  "group": {
+    "apply_to_join": "تقدّم بطلب للانضمام إلى [{name}]",
+    "invited_to_join": "دعا {inviter} للانضمام إلى [{group}]",
+    "joined_group": "انضممت إلى [{group}] بنجاح",
+    "invited_curr_to_join": "دعاك للانضمام إلى [{group}]",
+    "kicked_out": "تم إخراجك من [{group}] بواسطة {operator}",
+    "set_as_admin": "عيّنك مالك المجموعة مشرفًا في [{group}]",
+    "removed_as_admin": "سحب مالك المجموعة صلاحية المشرف في [{group}]"
+  },
+  "tab": {
+    "friend_messages": "رسائل الأصدقاء",
+    "group_messages": "رسائل المجموعات"
+  }
+}
