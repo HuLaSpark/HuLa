@@ -125,6 +125,10 @@ const settings = reactive([
       {
         label: 'العربية',
         value: 'ar-EG'
+      },
+      {
+        label: '日本語',
+        value: 'ja'
       }
     ]
   }

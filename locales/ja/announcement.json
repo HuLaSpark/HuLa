@@ -1,0 +1,36 @@
+{
+  "title": {
+    "create": "グループのお知らせを作成",
+    "view": "グループのお知らせ",
+    "edit": "グループのお知らせを編集"
+  },
+  "form": {
+    "placeholder": "お知らせを入力してください（1～600文字）",
+    "pinned": "トップに固定",
+    "actions": {
+      "cancel": "キャンセル",
+      "publish": "公開",
+      "new": "新しいお知らせを投稿"
+    }
+  },
+  "list": {
+    "empty": "お知らせはまだありません",
+    "loadMore": "さらに読み込む",
+    "noMore": "これ以上お知らせはありません",
+    "deleteConfirm": "すべてのメッセージを削除してもよろしいですか？",
+    "delete": {
+      "confirm": "削除",
+      "cancel": "キャンセル"
+    },
+    "expand": "展開",
+    "collapse": "折りたたむ"
+  },
+  "toast": {
+    "contentRequired": "お知らせの内容を入力してください",
+    "contentTooLong": "お知らせは600文字以内で入力してください",
+    "createSuccess": "お知らせを公開しました",
+    "createFail": "お知らせの公開に失敗しました",
+    "editSuccess": "お知らせを更新しました",
+    "editFail": "お知らせの更新に失敗しました"
+  }
+}

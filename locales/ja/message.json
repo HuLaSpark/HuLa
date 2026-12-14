@@ -1,0 +1,277 @@
+{
+  "file": {
+    "unknown_file": "不明なファイル",
+    "unknown_error": "不明なエラー",
+    "status": {
+      "downloaded": "ダウンロード済み",
+      "not_downloaded": "未ダウンロード"
+    },
+    "toast": {
+      "missing_local": "ファイルがこの端末に見つかりません。先にダウンロードしてください",
+      "reveal_fail": "フォルダーでファイルを表示できません",
+      "open_fail_hint": "ファイルを開けないか、表示できません。ファイルマネージャーで手動で探してください。",
+      "download_open_fail": "ファイルをダウンロードしましたが、開けないか、表示できません。ファイルマネージャーで手動で探してください。",
+      "download_failed": "ファイルのダウンロードに失敗しました：{reason}"
+    }
+  },
+  "video": {
+    "unknown_video": "動画ファイル",
+    "uploading": "動画をアップロード中... {progress}%",
+    "opening": "動画を開いています..."
+  },
+  "file_upload": {
+    "title": "ファイルを送信",
+    "cancel": "キャンセル",
+    "send": "送信（{count}）"
+  },
+  "file_upload_progress": {
+    "uploading_with_name": "アップロード中：{name}",
+    "uploading": "ファイルをアップロード中",
+    "preparing": "アップロードを準備中",
+    "completed_failed": "アップロードが完了しました（{count}件失敗）",
+    "completed": "アップロードが完了しました"
+  },
+  "voice_recorder": {
+    "tap_prefix": "ここの",
+    "tap_suffix": "をタップして話す",
+    "recording": "録音中",
+    "processing": "音声を処理中",
+    "error": "録音に失敗しました"
+  },
+  "call_window": {
+    "incoming": "着信",
+    "video_call": "ビデオ通話",
+    "voice_call": "音声通話",
+    "unknown_user": "不明なユーザー",
+    "status": {
+      "calling": "発信中",
+      "ongoing": "通話中",
+      "ended": "通話が終了しました",
+      "preparing": "準備中"
+    },
+    "mic_on": "マイクをオン",
+    "mic_off": "マイクをオフ",
+    "speaker_on": "スピーカーをオン",
+    "speaker_off": "スピーカーをオフ",
+    "camera_disable": "カメラをオフにする",
+    "camera_enable": "カメラをオンにする",
+    "hangup": "終了"
+  },
+  "permission": {
+    "mic": {
+      "title": "マイクの権限",
+      "denied": "マイクの使用が許可されていません。システム設定で有効にして、もう一度お試しください",
+      "unavailable": "マイクが検出されませんでした"
+    },
+    "camera": {
+      "title": "カメラの権限",
+      "denied": "カメラの使用が許可されていません。システム設定で有効にして、もう一度お試しください",
+      "unavailable": "カメラが検出されませんでした"
+    },
+    "open_settings": "システム設定を開く",
+    "retry": "再試行",
+    "hangup": "終了",
+    "requesting": "デバイスの権限をリクエスト中..."
+  },
+  "friend_verify": {
+    "title": "友だち追加のリクエスト",
+    "account": "アカウント：{account}",
+    "placeholder": "ひとこと送りましょう...",
+    "send_btn": "友だちを追加",
+    "toast_success": "友だちリクエストを送信しました",
+    "default_msg": "{name}です"
+  },
+  "group_verify": {
+    "title": "グループ参加のリクエスト",
+    "account": "グループID：{account}",
+    "placeholder": "確認メッセージを入力",
+    "send_btn": "参加をリクエスト",
+    "toast_success": "グループ参加のリクエストを送信しました",
+    "default_msg": "{name}です"
+  },
+  "message_list": {
+    "sync_loading": "メッセージを同期中",
+    "official_popover": "公式グループ",
+    "bot_popover": "HuLaアシスタント",
+    "mention_tag": "[メンションされました]",
+    "shield_group": "グループをミュート中",
+    "shield_user": "ユーザーをミュート中",
+    "empty_description": "友だちとトークを始めましょう！",
+    "empty_action": "友だちを探す",
+    "default_last_msg": "HuLaへようこそ"
+  },
+  "message_menu": {
+    "pin_success": "固定しました",
+    "unpin_success": "固定を解除しました",
+    "pin_fail": "固定に失敗しました",
+    "unpin_fail": "固定の解除に失敗しました",
+    "copy_success": "{account}をコピーしました",
+    "shield_success": "メッセージをブロックしました",
+    "unshield_success": "ブロックを解除しました",
+    "delete_friend_success": "友だちを削除しました",
+    "cannot_dissolve_channel": "チャンネルは解散できません",
+    "cannot_quit_channel": "チャンネルは退会できません",
+    "dissolve_group_success": "グループを解散しました",
+    "quit_group_success": "グループを退会しました",
+    "notification_allowed": "通知をオンにしました",
+    "notification_silent": "通知せずに受信します"
+  },
+  "image_viewer": {
+    "zoom_out": "縮小",
+    "zoom_in": "拡大",
+    "rotate_left": "左に回転",
+    "rotate_right": "右に回転",
+    "reset": "リセット",
+    "save_as": "名前を付けて保存",
+    "first_image": "最初の画像です",
+    "last_image": "最後の画像です",
+    "filter_name": "画像"
+  },
+  "video_viewer": {
+    "previous_video": "前の動画",
+    "next_video": "次の動画",
+    "play": "再生",
+    "pause": "一時停止",
+    "mute": "ミュート",
+    "unmute": "ミュート解除",
+    "tip_playing_index": "{index}本目の動画を再生中",
+    "tip_playing_previous": "前の動画を再生中",
+    "tip_first": "最初の動画です",
+    "tip_playing_next": "次の動画を再生中",
+    "tip_last": "最後の動画です"
+  },
+  "screenshot": {
+    "border_radius": "角丸",
+    "redo": "やり直し",
+    "undo": "元に戻す",
+    "confirm": "OK",
+    "cancel": "キャンセル",
+    "tool_rect": "四角形",
+    "tool_circle": "円",
+    "tool_arrow": "矢印",
+    "tool_mosaic": "モザイク",
+    "tooltip_drag": "ドラッグして選択範囲を調整",
+    "tooltip_resize": "ハンドルをドラッグしてサイズを変更",
+    "save_success": "スクリーンショットをクリップボードにコピーしました",
+    "save_failed": "スクリーンショットに失敗しました。もう一度お試しください"
+  },
+  "lock_screen": {
+    "title": "画面ロック",
+    "password_label": "ロック用パスワード",
+    "password_placeholder": "ロック用パスワードを入力",
+    "confirm_button": "OK",
+    "validation_required": "ロック用パスワードを入力してください",
+    "tip_description": "Tauri、Vue 3、Vite 5、UnoCSS、TypeScriptなどの最先端技術で作られた、オープンソースのメッセージングアプリです。",
+    "enter_system_tooltip": "入る",
+    "unlocking": "ロック解除中",
+    "wrong_password": "パスワードが正しくありません。もう一度お試しください",
+    "toast_empty_password": "パスワードを入力してください",
+    "return_action": "戻る",
+    "logout_action": "ログアウト",
+    "forgot_password": "パスワードを忘れた場合",
+    "enter_system_action": "入る"
+  },
+  "check_update": {
+    "current_version": "現在のバージョン",
+    "new_tag": "NEW",
+    "new_release_date": "新バージョンのリリース日：",
+    "release_date": "リリース日：",
+    "log_title": "リリースノート",
+    "collapse": "折りたたむ",
+    "expand": "展開",
+    "ignore": "無視",
+    "update_now": "今すぐアップデート",
+    "check_now": "アップデートを確認",
+    "downloading": "ダウンロード中...",
+    "update_success": "アップデートしました",
+    "confirm_update": "アップデートを実行しますか？",
+    "confirm_ignore": "無視すると、このお知らせは表示されなくなりますが、後からアップデートすることもできます。無視しますか？",
+    "update_error": "アップデートの確認に失敗しました。しばらくしてからもう一度お試しください",
+    "fetch_log_failed": "リリースノートを読み込めませんでした。トークンを設定してもう一度お試しください",
+    "download_success_toast": "インストーラーをダウンロードしました。まもなくインストールして再起動します",
+    "restart_failed": "再起動に失敗しました。手動で再起動してください"
+  },
+  "notify": {
+    "new_messages": "新着メッセージ",
+    "ignore_all": "すべて無視"
+  },
+  "tray": {
+    "online_status_window_title": "オンライン状況",
+    "more_status": "その他のステータス",
+    "mute_all": "すべての音をミュート",
+    "unmute_all": "すべての音を有効にする",
+    "open_main_panel": "メインパネルを開く",
+    "exit": "終了"
+  },
+  "location": {
+    "modal": {
+      "title": {
+        "map_error": "地図のエラー",
+        "location_error": "位置情報の取得に失敗",
+        "default": "位置を選択"
+      },
+      "result": {
+        "map_error_title": "地図を読み込めませんでした",
+        "location_error_title": "位置情報を取得できませんでした"
+      },
+      "buttons": {
+        "cancel": "キャンセル",
+        "retry": "再試行",
+        "send": "位置情報を送信"
+      },
+      "loading": {
+        "locating": "位置情報を取得中...",
+        "map": "地図を読み込み中..."
+      },
+      "info": {
+        "current": "現在地",
+        "fetching_address": "住所を取得中...",
+        "coordinate": "座標：{lat}, {lng}",
+        "unknown_address": "不明な住所"
+      },
+      "errors": {
+        "missing_api_key": "Tencent MapのAPIキーが設定されていません",
+        "geocode_failed": "住所を取得できませんでした"
+      }
+    },
+    "map": {
+      "marker_current": "現在地"
+    },
+    "hook": {
+      "permission_check_failed": "位置情報の権限を確認できませんでした",
+      "unsupported": "このブラウザは位置情報に対応していません",
+      "error_generic": "位置情報を取得できませんでした",
+      "permission_denied": "位置情報の使用が許可されていません",
+      "position_unavailable": "位置情報を利用できません",
+      "timeout": "位置情報のリクエストがタイムアウトしました"
+    }
+  },
+  "update_window": {
+    "updating": "アップデート中",
+    "fetch_commit_failed": "v{version}のリリースノートを読み込めませんでした",
+    "fetch_release_error": "リリース情報を取得できませんでした",
+    "fetch_release_error_with_reason": "リリース情報を取得できませんでした：{reason}"
+  },
+  "multi_choose": {
+    "search_placeholder": "トークを検索",
+    "send_to_separately": "個別に送信先：",
+    "leave_message_placeholder": "メッセージを添える",
+    "single_forward": "1件ずつ転送",
+    "merge_forward": "まとめて転送",
+    "save_to_pc": "PCに保存",
+    "delete_action": "削除",
+    "exit_multi_select": "選択を終了",
+    "cancel_button": "キャンセル",
+    "send_button": "送信",
+    "not_implemented": "未実装です",
+    "select_delete_prompt": "削除するメッセージを選択してください",
+    "delete_confirm": "削除したメッセージは履歴から消えます。{count}件のメッセージを削除しますか？",
+    "room_missing": "現在のトークを特定できないため、削除に失敗しました",
+    "delete_failed_short": "メッセージの削除に失敗しました",
+    "delete_failed_retry": "削除に失敗しました。しばらくしてからもう一度お試しください",
+    "delete_success": "選択したメッセージを削除しました",
+    "forward_success": "メッセージを転送しました",
+    "forward_failed": "転送に失敗しました",
+    "non_text_message": "[テキスト以外のメッセージ]"
+  }
+}

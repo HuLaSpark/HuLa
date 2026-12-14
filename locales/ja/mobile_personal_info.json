@@ -1,0 +1,21 @@
+{
+  "account": "ID",
+  "unlocked_count_park": {
+    "text1": "獲得済み",
+    "text2": "個のバッジ"
+  },
+  "no_medal": "メダルはまだありません～",
+  "follower": "フォロワー",
+  "follow": "フォロー中",
+  "like": "いいね",
+  "edit_profile": "プロフィールを編集",
+  "remove_user": "削除",
+  "add_friend": "友だちを追加",
+  "open_bot": "ボットを開く",
+  "chat": "トーク",
+  "delete_user": {
+    "success": "友だちを削除しました",
+    "failed": "友だちの削除に失敗しました"
+  },
+  "not_found": "友だちが見つかりません"
+}

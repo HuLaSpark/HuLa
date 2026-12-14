@@ -1,0 +1,193 @@
+{
+  "button": {
+    "login": {
+      "default": "ログイン",
+      "network_error": "ネットワークエラー"
+    },
+    "qr_code": "QRコード",
+    "cancel_login": "キャンセル",
+    "remove_account": "削除"
+  },
+  "input": {
+    "account": {
+      "placeholder": "メールアドレス / HuLaアカウント"
+    },
+    "pass": {
+      "placeholder": "HuLaのパスワードを入力"
+    }
+  },
+  "option": {
+    "more": "その他のオプション",
+    "items": {
+      "forget": "パスワードを忘れた場合",
+      "network_setting": "ネットワーク設定"
+    }
+  },
+  "term": {
+    "checkout": {
+      "text1": "以下に同意します：",
+      "text2": " 利用規約 ",
+      "text3": " と ",
+      "text4": "プライバシーポリシー"
+    }
+  },
+  "auth_way": {
+    "acc_pss": "アカウントとパスワードでログイン"
+  },
+  "register": "アカウント登録",
+  "third_party": {
+    "title": "OAuthでログイン / 新規登録",
+    "gitee": "Giteeでログイン",
+    "github": "GitHubでログイン",
+    "gitcode": "GitCodeでログイン"
+  },
+  "qr_code_expired": "QRコードの有効期限が切れました",
+  "qr_code_expired_hint": "しばらくしてからもう一度お試しください",
+  "qr_code_scan_hint": "HuLaアプリでQRコードをスキャンしてください",
+  "qr_code_gen_fail_hint": "QRコードを生成できませんでした",
+  "qr_code_scan_success_hint": "スキャンしました。認証をお待ちください",
+  "wait_auth_hint": "認証を待っています...",
+  "login_success": "ログインしました",
+  "fetch_user_fail": "ユーザー情報を取得できませんでした",
+  "refreshing": "更新中...",
+  "loading": "読み込み中...",
+  "scan_qr_code_fail": "QRコードのスキャンに失敗しました",
+  "status": {
+    "logging_in": "ログイン中...",
+    "success_redirect": "移動中...",
+    "service_disconnected": "サービスに接続できません"
+  },
+  "qr": {
+    "overlay": {
+      "success": "ログインしました",
+      "error": "QRコードのスキャンに失敗しました",
+      "auth": "スキャンしました。認証をお待ちください",
+      "expired": "QRコードの有効期限が切れました",
+      "fetch_failed": "ログインしましたが、ユーザー情報を取得できませんでした",
+      "generate_fail": "QRコードを生成できませんでした",
+      "general_error": "問題が発生しました",
+      "refreshing": "更新中..."
+    },
+    "load_text": {
+      "loading": "読み込み中...",
+      "refreshing": "更新中...",
+      "scan_hint": "HuLaアプリでスキャン",
+      "login": "ログイン中...",
+      "retry": "しばらくしてからもう一度お試しください",
+      "auth_pending": "認証を待っています..."
+    },
+    "actions": {
+      "account_login": "パスワードでログイン",
+      "register": "登録",
+      "register_title": "登録"
+    }
+  },
+  "guide": {
+    "welcome": {
+      "title": "🎉 HuLaへようこそ",
+      "desc": "HuLaはTauriで作られており、Windows、macOS、Linux、iOS、Androidに対応しています"
+    },
+    "privacy": {
+      "title": "🤔 プライバシーと利用規約",
+      "desc": "まずHuLaのプライバシーポリシーと利用規約をご確認ください"
+    },
+    "network": {
+      "title": "⚙️ ネットワーク設定",
+      "desc": "HuLaでは、公式のエンドポイントの代わりに独自のサービスエンドポイントを指定できます"
+    },
+    "register": {
+      "title": "🤓 ログイン方法",
+      "desc": "アカウントを登録し、プロフィールを設定してからHuLaをご利用ください"
+    },
+    "actions": {
+      "next": "次へ",
+      "prev": "戻る",
+      "done": "完了",
+      "progress": "{current}/{total}"
+    }
+  },
+  "network": {
+    "title": "ネットワーク設定",
+    "tabs": {
+      "api": "API",
+      "ws": "WebSocket"
+    },
+    "fields": {
+      "type": "種類",
+      "host": "IPアドレスまたはドメイン",
+      "port": "ポート",
+      "suffix": "サフィックス"
+    },
+    "placeholder": {
+      "host": "127.0.0.1 or hulaspark.com",
+      "port": "443",
+      "api_suffix": "api",
+      "ws_suffix": "websocket"
+    },
+    "api": {
+      "options": {
+        "none": "無効（公式エンドポイントを使用）",
+        "http": "HTTP",
+        "https": "HTTPS"
+      }
+    },
+    "ws": {
+      "options": {
+        "none": "無効（公式エンドポイントを使用）",
+        "ws": "WS",
+        "wss": "WSS"
+      }
+    },
+    "actions": {
+      "save": "保存",
+      "back": "戻る"
+    },
+    "messages": {
+      "incomplete": "ネットワークの必須項目をすべて入力してください",
+      "save_success": "ネットワーク設定を保存しました",
+      "save_failed": "ネットワーク設定の保存に失敗しました：{error}"
+    }
+  },
+  "mobile": {
+    "welcome_title": "HI, ようこそ",
+    "tabs": {
+      "login": "ログイン",
+      "register": "登録"
+    },
+    "forget_code": "お忘れの場合",
+    "btn": {
+      "login": "ログイン"
+    },
+    "input": {
+      "account_placeholder": "HuLaアカウントを入力",
+      "code_placeholder": "パスワードを入力"
+    },
+    "register": {
+      "input": {
+        "nickname": "ニックネーム",
+        "password": "パスワード",
+        "confirm_password": "パスワード（確認）",
+        "email": "メールアドレス",
+        "email_verification_code": "メール認証コードを入力"
+      },
+      "btn": {
+        "register": "登録",
+        "next": "次へ",
+        "send_email_code": "コードを送信",
+        "resend_in": "{seconds}秒後に再送信"
+      },
+      "pass_validate_info": {
+        "minlength": "{len}文字以上",
+        "valid_characters": "英字と数字で構成してください",
+        "must_special_char": "記号を含める必要があります"
+      }
+    },
+    "email_invalid": "メールアドレスが正しくありません。",
+    "code_sent_email": "認証コードを送信しました。メールをご確認ください。",
+    "code_send_failed_with_reason": "認証コードの送信に失敗しました：{reason}",
+    "code_send_failed_retry": "認証コードの送信に失敗しました。しばらくしてからもう一度お試しください。",
+    "complete_info_before_register": "登録の前に情報を入力してください。",
+    "register_success": "登録が完了しました。",
+    "register_fail": "登録に失敗しました。"
+  }
+}

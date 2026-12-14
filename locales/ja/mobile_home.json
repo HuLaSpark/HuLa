@@ -1,0 +1,25 @@
+{
+  "menu": {
+    "pintop": "トップに固定",
+    "unpin": "固定を解除",
+    "read": "既読にする",
+    "unread": "未読にする",
+    "delete": "削除"
+  },
+  "input": {
+    "search": "検索"
+  },
+  "noname": "名前なし",
+  "china": "中国",
+  "chat": {
+    "unpin": "固定を解除",
+    "pintop": "トップに固定",
+    "mark_as_read": "既読にする",
+    "mark_as_unread": "未読にする",
+    "delete": "削除"
+  },
+  "marked_as_read": "既読にしました",
+  "marked_as_unread": "未読にしました",
+  "mark_as_read_failed": "既読にできませんでした",
+  "mark_as_unread_failed": "未読にできませんでした"
+}
