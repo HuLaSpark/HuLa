@@ -1,0 +1,41 @@
+{
+  "title": "メッセージ",
+  "accept": "承認",
+  "approved": "承認済み",
+  "refused": "拒否済み",
+  "agreed": "承諾済み",
+  "declined": "辞退済み",
+  "pending": "保留中",
+  "ignored": "無視済み",
+  "notification": {
+    "friend": "友だちの通知",
+    "group": "グループの通知"
+  },
+  "friend_request_message": "メッセージ：",
+  "unknown_user": "不明",
+  "empty_require": "友だちリクエストはありません",
+  "empty_group_require": "グループ参加リクエストの通知はありません",
+  "menu": {
+    "decline": "辞退",
+    "ignore": "無視"
+  },
+  "friend_request_status": {
+    "accepted": "リクエストが承認されました",
+    "verifying": "招待を確認中です",
+    "sent": "友だちリクエストを送信しました"
+  },
+  "loading": "読み込み中{tail}",
+  "group": {
+    "apply_to_join": "[{name}]への参加をリクエスト",
+    "invited_to_join": "{inviter}さんを[{group}]に招待",
+    "joined_group": "[{group}]に参加しました",
+    "invited_curr_to_join": "[{group}]に招待されました",
+    "kicked_out": "{operator}さんにより[{group}]から退会させられました",
+    "set_as_admin": "グループオーナーにより[{group}]の管理者に設定されました",
+    "removed_as_admin": "グループオーナーにより[{group}]の管理者権限が解除されました"
+  },
+  "tab": {
+    "friend_messages": "友だちのメッセージ",
+    "group_messages": "グループのメッセージ"
+  }
+}

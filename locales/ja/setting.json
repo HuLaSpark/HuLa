@@ -1,0 +1,162 @@
+{
+  "common": {
+    "provider_label": "提供元",
+    "provider_name": "HuLa",
+    "tag_new": "NEW"
+  },
+  "footer": {
+    "like_product": "このアプリを気に入っていただけましたか？",
+    "star_cta": "GitHubでスターを付ける",
+    "share_joiner": "または",
+    "share_cta": "ご意見をお寄せください",
+    "star_popover_title": "GitHubでスターをお願いします",
+    "star_popover_desc": "HuLaを気に入っていただけましたら、GitHubのリポジトリにスターをいただけませんか？小さなご協力ですが、素晴らしい機能を提供し続ける大きな力になります。",
+    "later": "あとで",
+    "star_button": "スターを付ける",
+    "issue_popover_title": "GitHubでフィードバックを送る",
+    "issue_popover_desc": "どんなご意見も大切にしています。改善してほしい機能や使い心地など、ぜひお聞かせください！",
+    "issue_button": "フィードバックを送信"
+  },
+  "general": {
+    "title": "一般",
+    "appearance": {
+      "title": "外観",
+      "theme": {
+        "auto": "システムに合わせる",
+        "light": "ライト",
+        "dark": "ダーク"
+      }
+    },
+    "chat": {
+      "title": "トーク",
+      "translate_service": "翻訳サービス",
+      "translate_options": {
+        "tencent": "Tencent Cloud翻訳",
+        "youdao": "Youdao翻訳"
+      }
+    },
+    "ui": {
+      "title": "UI",
+      "language": "言語",
+      "blur": "ぼかし効果",
+      "shadow": "影を有効にする",
+      "font": "フォント",
+      "menu_name": "メニュー名",
+      "font_options": {
+        "PingFang": "PingFang",
+        "AliFangYuan": "Alibaba Rounded"
+      }
+    },
+    "system": {
+      "title": "システム",
+      "close_panel": "閉じるボタンの動作",
+      "close_options": {
+        "minimize_to_tray": "トレイに最小化",
+        "exit_program": "そのまま終了"
+      },
+      "close_prompt": "閉じるときに確認",
+      "esc_close_window": "ESCキーでウィンドウを閉じる"
+    }
+  },
+  "login": {
+    "title": "ログイン",
+    "auto_login_startup": "起動時に自動でログイン",
+    "launch_startup": "システム起動時に起動"
+  },
+  "notice": {
+    "title": "通知",
+    "sound": "サウンド",
+    "message_sound": "新着メッセージの通知音",
+    "message_sound_descript": "オンにすると、新しいメッセージを受信したときに通知音が鳴ります。",
+    "message_volume": "通知音の音量",
+    "message_volume_descript": "ドラッグして通知音の音量を調整します（0～100）。",
+    "group_setting": "グループの設定",
+    "select_all": "すべて選択",
+    "group_notic_type": {
+      "allow": "許可",
+      "silent": "サイレント",
+      "block": "ブロック"
+    },
+    "input": {
+      "search_group_placholder": "グループを検索"
+    },
+    "batch_set": "一括設定",
+    "message_select_group_first": "先に設定するグループトークを選択してください。",
+    "unknow_group": "不明なグループ",
+    "group_chat_not_found": "グループトークの情報が見つかりません。",
+    "setup_fail": "設定に失敗しました",
+    "message_group_batch_setup_success": "一括設定が完了しました！{count}件のグループトークを{type}に設定しました。",
+    "message_group_batch_update_result": "一括更新が完了しました：成功{success_count}件、失敗{fail_count}件。",
+    "message_reminder_allowed": "メッセージの通知を許可しました",
+    "message_reminder_silent": "メッセージは受信しますが、通知しません",
+    "message_ring": "着信音",
+    "message_unblocked": "ブロックを解除しました"
+  },
+  "shortcut": {
+    "title": "ショートカット",
+    "global_shortcut_title": "グローバル",
+    "enable_global_shortcuts": "グローバルショートカットを有効にする",
+    "enable_global_shortcuts_hint": "オフにすると、以下のショートカットはすべて無効になります。",
+    "function_shortcut_title": "機能",
+    "message_title": "メッセージ",
+    "screenshot": "スクリーンショット",
+    "screenshot_hint": "ショートカットキーを押して撮影します",
+    "panel_switch": "メインパネルの切り替え",
+    "panel_switch_hint": "ショートカットキーを押してメインパネルを切り替えます",
+    "message_shortcut": "メッセージ",
+    "send_message_shortcut": "メッセージの送信",
+    "send_message_shortcut_hint": "ショートカットキーを押してメッセージを送信します",
+    "send_message_shortcut_option": "{key}で送信",
+    "unbound": "未割り当て",
+    "bound": "割り当て済み",
+    "reset": "リセット",
+    "shortcut_update_result": "{name}を更新しました",
+    "shortcut_setting_failed": "{name}の設定に失敗しました",
+    "global_enable": "グローバルショートカットを有効にしました",
+    "global_disable": "グローバルショートカットを無効にしました",
+    "global_toggle_failed": "グローバルショートカットの切り替えに失敗しました",
+    "send_message_updated": "メッセージ送信のショートカットを更新しました",
+    "send_message_failed": "メッセージ送信のショートカットの設定に失敗しました"
+  },
+  "storage": {
+    "title": "ストレージ",
+    "file_scan_progress": "スキャンの進捗",
+    "usage": "ファイルスキャンの進捗",
+    "used_space": "使用済み容量",
+    "app_used_space": "HuLaのデータ",
+    "free_space": "空き容量",
+    "directory": "ディレクトリ",
+    "curr_dir": "現在のディレクトリ",
+    "current_file": "現在のファイル",
+    "scanning_progress": "スキャンの進捗",
+    "processed_files": "処理済みファイル",
+    "processed_files_unit": "{count}件のファイル",
+    "total_size": "合計サイズ",
+    "mount_point": "マウントポイント",
+    "disk_total": "ディスクの合計容量",
+    "disk_used": "ディスクの使用量",
+    "disk_usage_percent": "ディスクの使用率（%）",
+    "elapsed": "経過時間",
+    "elapsed_unit": "{seconds}秒",
+    "path_type": "スキャン対象ディレクトリの種類",
+    "path_type_default": "デフォルト",
+    "path_type_custom": "カスタム",
+    "fetching_directory": "ディレクトリを取得中...",
+    "select_directory": "ディレクトリを選択",
+    "start_scan": "スキャンを開始",
+    "scanning": "スキャン中...",
+    "select_directory_title": "スキャンするディレクトリを選択",
+    "select_directory_failed": "ディレクトリの選択に失敗しました",
+    "select_directory_error": "ディレクトリの選択に失敗しました"
+  },
+  "theme": {
+    "title": "テーマ",
+    "restore_default": "元に戻す",
+    "versatile": {
+      "title": "カラフルなパレット",
+      "description": "色の魅力を感じて、自分だけのパレットを作りましょう",
+      "simple": "ミニマルで上品"
+    }
+  },
+  "unknow": "不明"
+}

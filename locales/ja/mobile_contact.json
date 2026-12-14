@@ -1,0 +1,17 @@
+{
+  "title": "連絡先",
+  "input": {
+    "search": "検索"
+  },
+  "my_chat": "自分のトーク",
+  "tab": {
+    "contacts": "友だち",
+    "group": "グループ"
+  },
+  "friend": {
+    "title": "友だち"
+  },
+  "group": {
+    "title": "参加中のグループ"
+  }
+}

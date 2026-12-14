@@ -1,0 +1,49 @@
+{
+  "title": "パスワードを忘れた場合",
+  "steps": {
+    "verify_email": "メールアドレスの確認",
+    "set_new_password": "パスワードの設定",
+    "done": "完了"
+  },
+  "input": {
+    "label": {
+      "email": "メールアドレス",
+      "email_verification_code": "認証コード",
+      "new_pass": "新しいパスワード",
+      "confirm_password": "パスワード（確認）"
+    },
+    "email": "メールアドレス",
+    "email_code": "コード",
+    "new_pass": "新しいパスワードを入力してください（{len}文字）",
+    "confirm_password": "パスワードをもう一度入力してください"
+  },
+  "validation": {
+    "minlength": "{len}文字以上",
+    "valid_characters": "英字と数字で構成してください",
+    "must_special_char": "記号を含める必要があります",
+    "passwords_match": "パスワードが一致しています"
+  },
+  "button": {
+    "send_email_code": "コードを送信",
+    "next": "次へ",
+    "go_back_setp": "戻る",
+    "submit": "送信"
+  },
+  "password_reset_success": "パスワードをリセットしました",
+  "password_reset_success_desc": "新しいパスワードでログインできます",
+  "rules": {
+    "email_require": "メールアドレスを入力してください",
+    "email_invalid": "正しいメールアドレスを入力してください",
+    "email_code_require": "メールに送信された認証コードを入力してください",
+    "code_length": "認証コードは{len}桁で入力してください",
+
+    "new_pass_require": "新しいパスワードを入力してください",
+    "new_pass_length": "パスワードは{len}文字で入力してください",
+
+    "confirm_pass_require": "パスワードを確認してください",
+    "pass_not_match": "パスワードが一致しません"
+  },
+  "too_many_requests": "リクエストが多すぎます。{s}秒後にもう一度お試しください",
+  "code_sent_email": "認証コードをメールで送信しました",
+  "email_resend_in": "{seconds}秒後に再送信"
+}

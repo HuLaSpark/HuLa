@@ -1,0 +1,47 @@
+{
+  "title": "コミュニティに投稿",
+  "content": {
+    "label": "投稿の内容",
+    "placeholder": "毎日をシェアしよう 😎"
+  },
+  "media_type": {
+    "label": "メディアの種類",
+    "option_image": "画像（現在ご利用いただけません）",
+    "option_video": "動画（現在ご利用いただけません）"
+  },
+  "visibility": {
+    "label": "公開範囲",
+    "public": "全体に公開",
+    "selected": "選択したユーザー",
+    "exclude": "特定のユーザーに非公開",
+    "emptySelectionHint": {
+      "visible": "公開するユーザーを選択してください",
+      "hidden": "公開しないユーザーを選択してください"
+    }
+  },
+  "visibility_selected_btn_label": "閲覧できるユーザーを選択",
+  "visibility_exclude_btn_label": "非公開にするユーザー...",
+  "visibility_select_btn": "ユーザーを選択（{count}人選択中）",
+  "btn": {
+    "cancel": "キャンセル",
+    "publish": "投稿"
+  },
+  "select_users": {
+    "title": "ユーザーを選択",
+    "search_placeholder": "ユーザーを検索",
+    "btn": {
+      "done": "完了"
+    }
+  },
+  "empty": "連絡先はまだありません",
+  "error": {
+    "publish_failed": "投稿に失敗しました。もう一度お試しください",
+    "required": "投稿の内容を入力してください",
+    "select_visible_users": "公開するユーザーを選択してください",
+    "select_exclude_users": "公開しないユーザーを選択してください"
+  },
+  "success": {
+    "publish_success": "投稿しました"
+  },
+  "unknown_user": "不明なユーザー"
+}
