@@ -257,7 +257,10 @@ class RustWebSocketClient {
     const listenerIndex = this.listenerController.size
     this.listenerController.add(
       await listen('ws-receive-message', (event: any) => {
-        info(`[ws]收到消息[监听器${listenerIndex}]: ${JSON.stringify(event.payload)}`)
+        const message = event.payload?.message
+        info(
+          `[ws]收到消息[监听器${listenerIndex}]: roomId=${message?.roomId ?? ''}, messageId=${message?.id ?? ''}, type=${message?.type ?? ''}`
+        )
         // debugger
         useMitt.emit(WsResponseMessageType.RECEIVE_MESSAGE, event.payload)
       })
