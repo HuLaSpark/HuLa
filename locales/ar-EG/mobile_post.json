@@ -1,0 +1,47 @@
+{
+  "title": "نشر في المجتمع",
+  "content": {
+    "label": "محتوى المنشور",
+    "placeholder": "شارك جزءًا من حياتك 😎"
+  },
+  "media_type": {
+    "label": "نوع الوسائط",
+    "option_image": "صورة (غير متاحة مؤقتًا)",
+    "option_video": "فيديو (غير متاح مؤقتًا)"
+  },
+  "visibility": {
+    "label": "إمكانية المشاهدة",
+    "public": "عام",
+    "selected": "أشخاص محددون",
+    "exclude": "إخفاء عن أشخاص محددين",
+    "emptySelectionHint": {
+      "visible": "يرجى تحديد المستخدمين الذين يمكنهم مشاهدة هذا المنشور",
+      "hidden": "يرجى تحديد المستخدمين الذين سيُخفى المنشور عنهم"
+    }
+  },
+  "visibility_selected_btn_label": "تحديد المشاهدين",
+  "visibility_exclude_btn_label": "إخفاء عن...",
+  "visibility_select_btn": "اختيار المستخدمين ({count} محدد)",
+  "btn": {
+    "cancel": "إلغاء",
+    "publish": "نشر"
+  },
+  "select_users": {
+    "title": "اختيار المستخدمين",
+    "search_placeholder": "ابحث عن المستخدمين",
+    "btn": {
+      "done": "تم"
+    }
+  },
+  "empty": "لا توجد جهات اتصال بعد",
+  "error": {
+    "publish_failed": "تعذّر نشر المنشور. يرجى المحاولة مجددًا",
+    "required": "لا يمكن أن يكون محتوى المنشور فارغًا",
+    "select_visible_users": "يرجى تحديد المستخدمين الذين يمكنهم مشاهدة هذا المنشور",
+    "select_exclude_users": "يرجى تحديد المستخدمين الذين سيُخفى المنشور عنهم"
+  },
+  "success": {
+    "publish_success": "تم نشر المنشور بنجاح"
+  },
+  "unknown_user": "مستخدم غير معروف"
+}

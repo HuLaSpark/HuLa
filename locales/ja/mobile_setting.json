@@ -1,0 +1,14 @@
+{
+  "title": "設定",
+  "silent_label": "通知",
+  "nickname": "ニックネーム",
+  "theme": "テーマ",
+  "language": "言語",
+  "button": {
+    "logout": "ログアウト"
+  },
+  "themes": {
+    "dark": "ダーク",
+    "light": "ライト"
+  }
+}

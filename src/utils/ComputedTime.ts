@@ -6,6 +6,8 @@ import 'dayjs/locale/zh-cn'
 import 'dayjs/locale/en'
 import 'dayjs/locale/ko'
 import 'dayjs/locale/es'
+import 'dayjs/locale/ar-kw'
+import 'dayjs/locale/ja'
 import { useI18nGlobal } from '@/services/i18n'
 
 export const setDayjsLocale = (lang: string) => {
@@ -16,7 +18,11 @@ export const setDayjsLocale = (lang: string) => {
       ? 'ko'
       : normalized.startsWith('es')
         ? 'es'
-        : 'en'
+        : normalized.startsWith('ar')
+          ? 'ar-kw'
+          : normalized.startsWith('ja')
+            ? 'ja'
+            : 'en'
   dayjs.locale(mapped)
 }
 

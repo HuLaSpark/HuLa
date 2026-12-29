@@ -1,0 +1,162 @@
+{
+  "common": {
+    "provider_label": "المزوّد",
+    "provider_name": "HuLa",
+    "tag_new": "جديد"
+  },
+  "footer": {
+    "like_product": "أعجبك هذا المنتج؟",
+    "star_cta": "امنحنا نجمة على GitHub",
+    "share_joiner": "و",
+    "share_cta": "شارك أفكارك القيّمة",
+    "star_popover_title": "امنحنا نجمة على GitHub",
+    "star_popover_desc": "إذا أعجبك HuLa وترغب في دعمنا، هل تمنح المستودع نجمة على GitHub؟ هذه الخطوة البسيطة تعني لنا الكثير وتساعدنا على مواصلة تقديم ميزات رائعة.",
+    "later": "لاحقًا",
+    "star_button": "امنح نجمة",
+    "issue_popover_title": "شارك ملاحظاتك على GitHub",
+    "issue_popover_desc": "كل فكرة مهمة. يسعدنا أن نسمع منك، لا تتردد في إخبارنا بالميزة أو التجربة التي ترغب في تحسينها!",
+    "issue_button": "إرسال الملاحظات"
+  },
+  "general": {
+    "title": "عام",
+    "appearance": {
+      "title": "المظهر",
+      "theme": {
+        "auto": "اتباع النظام",
+        "light": "فاتح",
+        "dark": "داكن"
+      }
+    },
+    "chat": {
+      "title": "المحادثة",
+      "translate_service": "خدمة الترجمة",
+      "translate_options": {
+        "tencent": "ترجمة Tencent Cloud",
+        "youdao": "ترجمة Youdao"
+      }
+    },
+    "ui": {
+      "title": "الواجهة",
+      "language": "اللغة",
+      "blur": "تمويه غاوسي",
+      "shadow": "تفعيل الظل",
+      "font": "نوع الخط",
+      "menu_name": "اسم القائمة",
+      "font_options": {
+        "PingFang": "PingFang",
+        "AliFangYuan": "Alibaba Rounded"
+      }
+    },
+    "system": {
+      "title": "النظام",
+      "close_panel": "سلوك زر الإغلاق",
+      "close_options": {
+        "minimize_to_tray": "تصغير إلى علبة النظام",
+        "exit_program": "الخروج مباشرةً"
+      },
+      "close_prompt": "تنبيه عند الإغلاق",
+      "esc_close_window": "إغلاق النافذة بمفتاح ESC"
+    }
+  },
+  "login": {
+    "title": "تسجيل الدخول",
+    "auto_login_startup": "تسجيل الدخول تلقائيًا عند بدء التشغيل",
+    "launch_startup": "التشغيل عند بدء النظام"
+  },
+  "notice": {
+    "title": "الإشعارات",
+    "sound": "الصوت",
+    "message_sound": "صوت تنبيه الرسائل الجديدة",
+    "message_sound_descript": "عند التفعيل، سيُشغَّل صوت تنبيه عند استلام رسالة جديدة.",
+    "message_volume": "مستوى صوت التنبيه",
+    "message_volume_descript": "اسحب لضبط مستوى صوت التنبيه (0-100).",
+    "group_setting": "إعدادات المجموعات",
+    "select_all": "تحديد الكل",
+    "group_notic_type": {
+      "allow": "السماح",
+      "silent": "صامت",
+      "block": "حظر"
+    },
+    "input": {
+      "search_group_placholder": "بحث في المجموعات"
+    },
+    "batch_set": "ضبط جماعي",
+    "message_select_group_first": "يرجى تحديد محادثة جماعية للإعداد أولًا.",
+    "unknow_group": "مجموعة غير معروفة",
+    "group_chat_not_found": "تعذّر العثور على معلومات المحادثة الجماعية.",
+    "setup_fail": "تعذّر الإعداد",
+    "message_group_batch_setup_success": "اكتمل الضبط الجماعي! تم ضبط المحادثات الجماعية ({count}) على {type}.",
+    "message_group_batch_update_result": "اكتمل التحديث الجماعي: {success_count} ناجحة، {fail_count} فاشلة.",
+    "message_reminder_allowed": "تم السماح بتذكيرات الرسائل",
+    "message_reminder_silent": "سيتم استلام الرسائل دون إشعار",
+    "message_ring": "رنين",
+    "message_unblocked": "تم إلغاء الحظر"
+  },
+  "shortcut": {
+    "title": "الاختصارات",
+    "global_shortcut_title": "عام",
+    "enable_global_shortcuts": "تفعيل الاختصارات العامة",
+    "enable_global_shortcuts_hint": "عند الإيقاف، سيتم تعطيل جميع الاختصارات أدناه.",
+    "function_shortcut_title": "الوظائف",
+    "message_title": "الرسائل",
+    "screenshot": "لقطة شاشة",
+    "screenshot_hint": "اضغط مفتاح الاختصار للالتقاط",
+    "panel_switch": "تبديل اللوحة الرئيسية",
+    "panel_switch_hint": "اضغط مفتاح الاختصار لتبديل اللوحة الرئيسية",
+    "message_shortcut": "الرسائل",
+    "send_message_shortcut": "إرسال الرسالة",
+    "send_message_shortcut_hint": "اضغط مفتاح الاختصار لإرسال رسالة",
+    "send_message_shortcut_option": "اضغط {key} للإرسال",
+    "unbound": "غير مرتبط",
+    "bound": "مرتبط",
+    "reset": "إعادة التعيين",
+    "shortcut_update_result": "تم تحديث {name}",
+    "shortcut_setting_failed": "تعذّر ضبط {name}",
+    "global_enable": "تم تفعيل الاختصارات العامة",
+    "global_disable": "تم تعطيل الاختصارات العامة",
+    "global_toggle_failed": "تعذّر تغيير حالة الاختصارات العامة",
+    "send_message_updated": "تم تحديث اختصار إرسال الرسالة",
+    "send_message_failed": "تعذّر تحديث اختصار إرسال الرسالة"
+  },
+  "storage": {
+    "title": "التخزين",
+    "file_scan_progress": "تقدم فحص الملفات",
+    "usage": "نسبة الملفات الممسوحة",
+    "used_space": "المساحة المستخدمة",
+    "app_used_space": "بيانات HuLa",
+    "free_space": "المساحة الحرة",
+    "directory": "المجلد",
+    "curr_dir": "المجلد الحالي",
+    "current_file": "الملف الحالي",
+    "scanning_progress": "تقدم الفحص",
+    "processed_files": "الملفات المعالجة",
+    "processed_files_unit": "الملفات: {count}",
+    "total_size": "الحجم الإجمالي",
+    "mount_point": "نقطة التركيب",
+    "disk_total": "إجمالي القرص",
+    "disk_used": "المستخدم من القرص",
+    "disk_usage_percent": "نسبة استخدام القرص %",
+    "elapsed": "الوقت المنقضي",
+    "elapsed_unit": "{seconds} ث",
+    "path_type": "نوع مجلد الفحص",
+    "path_type_default": "افتراضي",
+    "path_type_custom": "مخصص",
+    "fetching_directory": "جارٍ جلب المجلد...",
+    "select_directory": "اختيار المجلد",
+    "start_scan": "بدء الفحص",
+    "scanning": "جارٍ الفحص...",
+    "select_directory_title": "اختر مجلدًا للفحص",
+    "select_directory_failed": "تعذّر اختيار المجلد",
+    "select_directory_error": "تعذّر اختيار المجلد"
+  },
+  "theme": {
+    "title": "السمة",
+    "restore_default": "استعادة الافتراضي",
+    "versatile": {
+      "title": "لوحة ألوان متنوعة",
+      "description": "اكتشف جمال الألوان وصمّم لوحتك الخاصة",
+      "simple": "أناقة بسيطة"
+    }
+  },
+  "unknow": "غير معروف"
+}

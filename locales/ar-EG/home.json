@@ -1,0 +1,489 @@
+{
+  "search_suggestions": "اقتراحات",
+  "search_guide": "ابحث في مربع البحث",
+  "no_search_results": "لم يتم العثور على نتائج",
+  "search_result": "النتائج",
+  "search_history": "السجل",
+  "search_input_placeholder": "بحث",
+  "clear_search_history": "مسح",
+  "loading": {
+    "app": "جارٍ تحميل التطبيق...",
+    "left_panel": "جارٍ تحميل اللوحة اليسرى...",
+    "data": "جارٍ تحميل البيانات...",
+    "right_panel": "جارٍ تحميل اللوحة اليمنى..."
+  },
+  "action": {
+    "message": "الرسائل",
+    "message_short_title": "رسائل",
+    "contact": "الأصدقاء",
+    "contact_short_title": "الأصدقاء",
+    "file_manager": "مدير الملفات",
+    "file_manager_short_title": "الملفات",
+    "favorite": "المفضلة",
+    "favorite_short_title": "المفضلة",
+    "plugin": "الإضافات",
+    "plugin_manage": "إدارة الإضافات",
+    "more": "المزيد",
+    "opened": "مفتوح",
+    "start_group_chat": "بدء محادثة جماعية",
+    "add_friend_or_group": "إضافة صديق/مجموعة"
+  },
+  "plugins": {
+    "dynamic": "المنشورات",
+    "dynamic_short_title": "المنشورات",
+    "chatbot": "ChatBot",
+    "chatbot_short_title": "ChatBot",
+    "status": {
+      "builtin": "مدمج",
+      "uninstalling": "جارٍ الإزالة"
+    },
+    "actions": {
+      "install": "تثبيت",
+      "pin": "تثبيت في الشريط الجانبي",
+      "unpin": "إلغاء التثبيت",
+      "uninstall": "إزالة"
+    }
+  },
+  "search_window": {
+    "title": "البحث الشامل",
+    "tabs": {
+      "recommend": "توصيات",
+      "user": "البحث عن أصدقاء",
+      "group": "البحث عن مجموعات"
+    },
+    "placeholder": {
+      "recommend": "أدخل كلمات مفتاحية للاستكشاف",
+      "user": "ابحث بالاسم المستعار لإضافة أصدقاء",
+      "group": "أدخل معرّف المجموعة للبحث عن المجموعات"
+    },
+    "labels": {
+      "account": "الحساب: {account}"
+    },
+    "tooltip": {
+      "copy_account": "نسخ الحساب",
+      "bound_gitee": "مرتبط بـ Gitee",
+      "bound_github": "مرتبط بـ GitHub",
+      "bound_gitcode": "مرتبط بـ Gitcode"
+    },
+    "empty": {
+      "no_result": "لا توجد نتائج مطابقة",
+      "prompt": "أدخل كلمات مفتاحية للبحث"
+    },
+    "notification": {
+      "copy_success": "تم نسخ {account}",
+      "search_fail": "تعذّر البحث"
+    },
+    "buttons": {
+      "add": "إضافة",
+      "message": "رسالة",
+      "edit_profile": "تعديل الملف الشخصي"
+    },
+    "modal": {
+      "add_friend": "طلب إضافة صديق",
+      "add_group": "طلب الانضمام إلى مجموعة"
+    }
+  },
+  "chat_details": {
+    "single": {
+      "empty_signature": "لم يكتب هذا المستخدم نبذة بعد",
+      "region": "المنطقة: {place}",
+      "unknown": "غير معروف",
+      "badge_label": "الشارات:",
+      "call_only_single": "المكالمات الصوتية والمرئية متاحة في المحادثات الفردية فقط",
+      "friend_info_missing": "تعذّر تحميل معلومات الصديق",
+      "footer": {
+        "audio_call": "مكالمة صوتية",
+        "video_call": "مكالمة فيديو"
+      }
+    },
+    "group": {
+      "official_badge": "مجموعة رسمية",
+      "id": "معرّف المجموعة {account}",
+      "copy": "نسخ",
+      "copy_success": "تم نسخ {account}",
+      "info_missing": "تعذّر تحميل معلومات المجموعة",
+      "remark": {
+        "label": "الاسم المخصص للمجموعة",
+        "placeholder": "أدخل اسمًا مخصصًا",
+        "empty": "تعيين الاسم المخصص للمجموعة",
+        "success": "تم تحديث الاسم المخصص للمجموعة",
+        "fail": "تعذّر تحديث الاسم المخصص للمجموعة"
+      },
+      "nickname": {
+        "label": "اسمي في المجموعة",
+        "placeholder": "أدخل الاسم",
+        "empty": "غير محدد",
+        "success": "تم تحديث الاسم",
+        "fail": "تعذّر تحديث الاسم"
+      },
+      "announcement": {
+        "label": "الإعلانات",
+        "empty": "غير محدد",
+        "window_title": "عرض الإعلانات"
+      },
+      "members": {
+        "count": "الأعضاء ({count})",
+        "online": "متصل {count}"
+      }
+    },
+    "actions": {
+      "message": "رسالة"
+    },
+    "window": {
+      "image_viewer": "عارض الصور"
+    }
+  },
+  "chat_reaction": {
+    "like": "إعجاب",
+    "unsatisfied": "غير راضٍ",
+    "heart": "قلب",
+    "angry": "غاضب",
+    "party": "احتفال",
+    "rocket": "صاروخ",
+    "lol": "ضحك",
+    "clap": "تصفيق",
+    "flower": "زهرة",
+    "bomb": "قنبلة",
+    "question": "محتار",
+    "victory": "انتصار",
+    "light": "ضوء",
+    "red_envelope": "ظرف الحظ"
+  },
+  "chat_header": {
+    "bot_tag": "مساعد",
+    "status_abnormal": "حالة الصديق غير متاحة",
+    "toolbar": {
+      "audio_call": "مكالمة صوتية",
+      "video_call": "مكالمة فيديو",
+      "screen_share": "مشاركة الشاشة",
+      "remote_assist": "المساعدة عن بُعد",
+      "invite_to_group": "دعوة إلى مجموعة",
+      "start_group_chat": "بدء محادثة جماعية"
+    },
+    "sidebar": {
+      "single": {
+        "pin": "تثبيت في الأعلى",
+        "mute": "كتم الإشعارات",
+        "shield": "حظر المستخدم",
+        "delete_history": "حذف سجل المحادثة",
+        "delete_friend": "حذف الصديق",
+        "report": "تتعرض للمضايقة؟ أبلغ عن هذا المستخدم"
+      },
+      "group": {
+        "name_placeholder": "أدخل اسم المجموعة (12 حرفًا كحد أقصى)",
+        "official_badge": "مجموعة رسمية",
+        "copy": "نسخ",
+        "qr": "رمز QR",
+        "members": "أعضاء المجموعة",
+        "channel_members": "أعضاء القناة",
+        "my_name": "اسمي في المجموعة",
+        "remark": "الاسم المخصص للمجموعة",
+        "remark_desc": "(مرئي لك فقط)",
+        "settings": {
+          "title": "إعدادات المجموعة",
+          "pin": "تثبيت في الأعلى",
+          "mute": "كتم الإشعارات",
+          "scan": "السماح بالانضمام عبر رمز QR"
+        },
+        "message_settings": {
+          "title": "إعدادات الرسائل"
+        },
+        "manage_members": "إدارة الأعضاء",
+        "delete_history": "حذف سجل المحادثة",
+        "dissolve": "حلّ المجموعة",
+        "exit": "مغادرة المجموعة",
+        "report": "تتعرض للمضايقة؟ أبلغ عن هذه المجموعة"
+      }
+    },
+    "message_setting": {
+      "receive_no_alert": "الاستقبال دون تنبيهات",
+      "shield": "حظر الرسائل"
+    },
+    "modal": {
+      "confirm": "تأكيد",
+      "cancel": "إلغاء",
+      "invite_friends": "دعوة أصدقاء",
+      "tips": {
+        "delete_friend": "هل تريد حذف هذا الصديق؟",
+        "dissolve_group": "هل تريد حلّ هذه المجموعة؟",
+        "exit_group": "هل تريد مغادرة هذه المجموعة؟",
+        "rename_group": "هل تريد تغيير اسم المجموعة إلى {name}؟",
+        "update_info": "هل تريد حفظ التغييرات على معلومات المجموعة؟",
+        "delete_history": "هل تريد حذف سجل المحادثة المحلي؟"
+      }
+    },
+    "qr": {
+      "tip": "امسح رمز QR للانضمام",
+      "group_id_label": "معرّف المجموعة: ",
+      "actions": {
+        "forward": "إعادة توجيه",
+        "copy_group_id": "نسخ معرّف المجموعة",
+        "save_image": "حفظ الصورة"
+      },
+      "toast": {
+        "group_id_copied": "تم نسخ معرّف المجموعة",
+        "save_success": "تم حفظ الصورة",
+        "save_failed": "تعذّر حفظ الصورة"
+      }
+    },
+    "toast": {
+      "copy_success": "تم نسخ {account}",
+      "group_info_updated": "تم تحديث معلومات المجموعة",
+      "group_info_update_failed": "تعذّر تحديث معلومات المجموعة",
+      "todo": "قريبًا",
+      "pin_on": "تم التثبيت",
+      "pin_off": "تم إلغاء التثبيت",
+      "pin_failed": "تعذّر التثبيت",
+      "mute_on": "تم كتم الإشعارات",
+      "mute_off": "تم استعادة الإشعارات",
+      "shield_on": "تم حظر الرسائل",
+      "shield_off": "تم إلغاء حظر الرسائل",
+      "action_failed": "تعذّر تنفيذ العملية",
+      "group_name_empty": "لا يمكن أن يكون اسم المجموعة فارغًا",
+      "group_name_too_long": "لا يمكن أن يتجاوز اسم المجموعة 12 حرفًا",
+      "delete_history_success": "تم حذف سجل المحادثة",
+      "delete_history_failed": "تعذّر حذف سجل المحادثة",
+      "delete_friend_success": "تم حذف الصديق",
+      "dissolve_not_allowed": "لا يمكن حلّ القناة",
+      "dissolve_success": "تم حلّ المجموعة",
+      "exit_not_allowed": "لا يمكن مغادرة القناة",
+      "exit_success": "تمت مغادرة المجموعة",
+      "group_name_update_failed": "تعذّر تغيير اسم المجموعة"
+    }
+  },
+  "manage_group_member": {
+    "title": "إدارة أعضاء المجموعة",
+    "search_placeholder_mobile": "ابحث عن الأعضاء...",
+    "search_placeholder_pc": "ابحث في أعضاء المجموعة",
+    "selected_count": "الأعضاء المحددون: {count}",
+    "remove_button": "إزالة من المجموعة",
+    "dialog_negative": "إلغاء",
+    "dialog_positive": "تأكيد",
+    "remove_confirm": "هل تريد إزالة الأعضاء المحددين ({count})؟",
+    "channel_not_allowed": "لا يمكن للقنوات إزالة الأعضاء",
+    "select_member_warning": "حدّد الأعضاء المراد إزالتهم",
+    "remove_success": "تمت إزالة الأعضاء المحددين ({count})",
+    "remove_failed": "تعذّرت إزالة الأعضاء، يرجى إعادة المحاولة",
+    "confirm_remove_title": "تأكيد الإزالة",
+    "channel_manage_unsupported": "القنوات لا تدعم إدارة الأعضاء"
+  },
+  "profile_card": {
+    "online_status": "حالة الاتصال",
+    "status": {
+      "online": "متصل",
+      "offline": "غير متصل"
+    },
+    "labels": {
+      "account": "الحساب",
+      "location": "الموقع",
+      "badges": "الشارات",
+      "activities": "المنشورات"
+    },
+    "location_unknown": "غير معروف",
+    "tooltip": {
+      "copy_account": "نسخ الحساب",
+      "bound_gitee": "مرتبط بـ Gitee",
+      "bound_github": "مرتبط بـ GitHub",
+      "bound_gitcode": "مرتبط بـ Gitcode"
+    },
+    "buttons": {
+      "edit": "تعديل الملف الشخصي",
+      "message": "رسالة",
+      "add_friend": "إضافة صديق"
+    },
+    "notification": {
+      "copy_success": "تم نسخ {account}"
+    },
+    "modal": {
+      "add_friend": "طلب إضافة صديق"
+    },
+    "developer_badge": "مطوّر HuLa"
+  },
+  "profile_edit": {
+    "title": "تعديل الملف الشخصي",
+    "avatar": {
+      "change": "تغيير الصورة الرمزية",
+      "tips": "الحجم الموصى به 180x180 بكسل. يدعم صيغ JPG وPNG وWEBP، والملفات التي يقل حجمها عن 500 كيلوبايت"
+    },
+    "badge": {
+      "current": "الشارة الحالية:",
+      "wear": "ارتداء"
+    },
+    "form": {
+      "nickname": {
+        "label": "الاسم المستعار",
+        "placeholder": "أدخل اسمك المستعار",
+        "remaining": "عدد محاولات تغيير الاسم المتبقية: {count}"
+      }
+    },
+    "actions": {
+      "save": "حفظ"
+    },
+    "toast": {
+      "avatar_update_success": "تم تحديث الصورة الرمزية"
+    }
+  },
+  "chat_sidebar": {
+    "announcement": {
+      "title": "إعلان المجموعة",
+      "load_failed": "تعذّر تحميل الإعلان، يرجى إعادة المحاولة",
+      "default": "يرجى تجنّب مشاركة المعلومات الحساسة، والالتزام بأنظمة الإنترنت، وإلا فستتم إزالة الرسالة.",
+      "window": {
+        "add": "إضافة إعلان",
+        "view": "عرض الإعلان"
+      }
+    },
+    "actions": {
+      "retry": "إعادة المحاولة"
+    },
+    "online_members": "الأعضاء المتصلون {count}",
+    "search": {
+      "placeholder": "بحث"
+    },
+    "roles": {
+      "owner": "المالك",
+      "admin": "المشرف"
+    }
+  },
+  "about": {
+    "version": "الإصدار: {version} ({arch})",
+    "device": "الجهاز: {type}{version}",
+    "copyright": "حقوق النشر © {start}-{end} HuLaSpark",
+    "rights": "جميع الحقوق محفوظة."
+  },
+  "apply_list": {
+    "friend_notice": "طلبات الصداقة",
+    "group_notice": "إشعارات المجموعات",
+    "you": "أنت",
+    "unknown_user": "مستخدم غير معروف",
+    "message_label": "الرسالة: ",
+    "handler_label": "تمت المعالجة بواسطة: {name}",
+    "accept": "قبول",
+    "status": {
+      "accepted": "تمت الموافقة",
+      "rejected": "مرفوض",
+      "ignored": "تم التجاهل",
+      "rejected_by_other": "رفضه المستلم",
+      "pending": "في انتظار التحقق"
+    },
+    "friend": {
+      "accepted_you": "تمت الموافقة على الطلب",
+      "pending": "في انتظار التحقق",
+      "request": "يريد إضافتك صديقًا"
+    },
+    "group": {
+      "loading": "جارٍ التحميل...",
+      "apply": "طلب الانضمام إلى [{group}]",
+      "invite": "دعوة {name} للانضمام إلى [{group}]",
+      "invite_confirmed": "انضم إلى [{group}]",
+      "invite_you": "يدعوك للانضمام إلى [{group}]",
+      "kicked": "تمت إزالتك من [{group}] بواسطة {operator}",
+      "set_admin": "تم تعيينك مشرفًا في [{group}]",
+      "remove_admin": "تمت إزالة صلاحية الإشراف من [{group}]"
+    },
+    "dropdown": {
+      "reject": "رفض",
+      "ignore": "تجاهل"
+    },
+    "empty_friend": "لا توجد طلبات صداقة",
+    "empty_group": "لا توجد إشعارات مجموعات"
+  },
+  "chat_main": {
+    "network_offline": "الشبكة غير متاحة، يرجى التحقق من الإعدادات",
+    "network_connecting": "جارٍ الاتصال بالخادم...",
+    "network_ws_offline": "انقطع الاتصال بالخادم، جارٍ إعادة المحاولة",
+    "copy": {
+      "empty": "لا يوجد محتوى للنسخ",
+      "image_processing": "جارٍ تحويل صورة {format} إلى PNG...",
+      "image_success": "تم نسخ الصورة إلى الحافظة",
+      "image_convert_success": "تم تحويل الصورة إلى PNG ونسخها",
+      "selected_success": "تم نسخ النص المحدد",
+      "message_success": "تم نسخ الرسالة",
+      "unknown_error": "تعذّر نسخ المحتوى، يرجى المحاولة لاحقًا"
+    },
+    "feature": {
+      "coming_soon": "الميزة قيد التطوير"
+    },
+    "translate": {
+      "empty": "لا يوجد محتوى للترجمة"
+    },
+    "file": {
+      "missing_local": "الملف غير موجود محليًا، يرجى تنزيله أولًا",
+      "show_failed": "تعذّر عرض الملف في المجلد",
+      "download_prompt": "لم يتم تنزيل الملف بعد، يرجى تنزيله أولًا",
+      "download_success": "تم تنزيل الملف بنجاح",
+      "download_failed": "تعذّر تنزيل الملف، يرجى إعادة المحاولة",
+      "save_success": "تم حفظ الملف محليًا",
+      "save_failed": "تعذّر حفظ الملف، يرجى إعادة المحاولة"
+    },
+    "image": {
+      "fetch_failed": "تعذّر الحصول على رابط الصورة",
+      "locate_failed": "تعذّر تحديد موقع هذه الصورة حاليًا",
+      "download_prompt": "لم يتم تنزيل الصورة، جارٍ حفظها محليًا...",
+      "save_success": "تم حفظ الصورة محليًا",
+      "save_failed": "تعذّر حفظ الصورة",
+      "download_failed": "تعذّر تنزيل الصورة، يرجى إعادة المحاولة"
+    },
+    "delete": {
+      "invalid_session": "تعذّر تحديد جلسة هذه الرسالة",
+      "confirm": "ستختفي الرسائل المحذوفة من سجلّك. هل تريد المتابعة؟",
+      "success": "تم حذف الرسالة"
+    },
+    "announcement": {
+      "view_all": "عرض الكل"
+    },
+    "no_more": "لا توجد رسائل أخرى",
+    "new_messages": "رسائل جديدة: {count}",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "group_nickname": {
+      "title": "تعديل اسمك في المجموعة",
+      "placeholder": "أدخل اسمك في المجموعة",
+      "error": {
+        "empty": "لا يمكن أن يكون اسمك في المجموعة فارغًا",
+        "invalid_room": "معلومات المجموعة غير صالحة"
+      }
+    },
+    "toast": {
+      "searching": "جارٍ البحث عن الرسائل...",
+      "not_found": "تعذّر تحميل السجل، يرجى المحاولة مرة أخرى",
+      "multi_select_mobile": "تحديد عدة رسائل غير متاح على الجوال",
+      "disbanded_group": "تم حلّ هذه المجموعة"
+    }
+  },
+  "friends_list": {
+    "notice": {
+      "friend": "إشعارات الأصدقاء",
+      "group": "إشعارات المجموعات"
+    },
+    "tabs": {
+      "friend": "الأصدقاء",
+      "group": "المجموعات"
+    },
+    "collapse": {
+      "friend": "أصدقائي",
+      "group": "مجموعاتي"
+    },
+    "bot_tag": "مساعد",
+    "status": {
+      "online": "متصل",
+      "offline": "غير متصل"
+    },
+    "menu": {
+      "add_group": "إضافة فئة",
+      "rename_group": "إعادة تسمية الفئة",
+      "delete_group": "حذف الفئة"
+    }
+  },
+  "create_group": {
+    "title": "إنشاء محادثة جماعية",
+    "action": "إنشاء",
+    "success": "تم إنشاء المحادثة الجماعية",
+    "fail": "تعذّر إنشاء المحادثة الجماعية",
+    "required_tag": "مطلوب"
+  },
+  "file_drop": {
+    "title": "أفلت الملفات للإرسال",
+    "desc": "اسحب الصور أو الملفات وأفلتها هنا، وستستلمها المحادثة الحالية"
+  }
+}

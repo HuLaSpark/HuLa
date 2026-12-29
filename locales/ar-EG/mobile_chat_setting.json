@@ -1,0 +1,61 @@
+{
+  "title": "إعدادات {t}",
+  "type": {
+    "group": "مجموعة",
+    "single_chat": "محادثة"
+  },
+  "group_members_title": "أعضاء المجموعة",
+  "member_count": "عدد الأعضاء: {count}",
+  "group_invite_member": "دعوة",
+  "manage_group_members": "إدارة أعضاء المجموعة",
+  "search_history": "البحث في سجل المحادثة",
+  "id_card": {
+    "type": {
+      "group": "مجموعة",
+      "single_chat": "محادثة"
+    },
+    "qr_code_label": "{t} / رمز QR"
+  },
+  "group_notice": {
+    "title": "الإعلان"
+  },
+  "group_name": "اسم المجموعة",
+  "input": {
+    "group_name": "أدخل اسم المجموعة",
+    "group_alias": "أدخل اسمك في المجموعة",
+    "remark": "لا يظهر هذا الاسم إلا لك."
+  },
+  "group_alias": "اسمي في المجموعة",
+  "remark": "الاسم المخصص",
+  "remar_kprivate_visible": "(مرئي لك فقط)",
+  "setting_type": "إعدادات {t}",
+  "silent": "كتم الإشعارات",
+  "pintop": "تثبيت في الأعلى",
+  "delete_chat_history": "حذف سجل المحادثة",
+  "disband_group": "حلّ المجموعة",
+  "leave_group": "مغادرة المجموعة",
+  "delete_friend": "حذف الصديق",
+  "copy_id": "تم نسخ {id} بنجاح",
+  "confirm_disband_group": "هل أنت متأكد من حلّ هذه المجموعة؟",
+  "confirm_leave_group": "هل أنت متأكد من مغادرة هذه المجموعة؟",
+  "confirm_delete_friend": "هل أنت متأكد من حذف هذا الصديق؟",
+  "session_not_exist": "المحادثة الحالية غير موجودة",
+  "disband_channel_failed": "تعذّر حلّ القناة",
+  "group_disbanded": "تم حلّ المجموعة",
+  "leave_channel_failed": "تعذّرت مغادرة القناة",
+  "group_left": "لقد غادرت المجموعة",
+  "get_friend_info_failed": "تعذّر جلب معلومات الصديق",
+  "delete_friend_success": "تم حذف الصديق بنجاح",
+  "session_not_ready": "معلومات المحادثة الحالية غير جاهزة",
+  "unpinned_success": "تم إلغاء التثبيت بنجاح",
+  "pinned_success": "تم التثبيت بنجاح",
+  "pin_failed": "تعذّر التثبيت",
+  "group_note_updated": "تم تحديث ملاحظة المجموعة بنجاح",
+  "remark_updated": "تم تحديث الملاحظة {n} بنجاح",
+  "group_name_updated": "تم تحديث اسم المجموعة بنجاح",
+  "setting_failed": "تعذّر الإعداد",
+  "messages_muted": "تم حظر الرسائل",
+  "messages_unmuted": "تم إلغاء حظر الرسائل",
+  "notifications_silent": "تم السماح بالرسائل مع إيقاف الإشعارات",
+  "notifications_enabled": "تم تفعيل الإشعارات"
+}

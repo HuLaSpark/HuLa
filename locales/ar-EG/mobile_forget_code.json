@@ -1,0 +1,47 @@
+{
+  "title": "نسيت كلمة المرور",
+  "steps": {
+    "verify_email": "التحقق من البريد الإلكتروني",
+    "set_new_password": "تعيين كلمة المرور",
+    "done": "تم"
+  },
+  "input": {
+    "label": {
+      "email": "البريد الإلكتروني",
+      "email_verification_code": "رمز التحقق",
+      "new_pass": "كلمة المرور الجديدة",
+      "confirm_password": "تأكيد كلمة المرور"
+    },
+    "email": "البريد الإلكتروني",
+    "email_code": "الرمز",
+    "new_pass": "يرجى إدخال كلمة مرور جديدة ({len} حرفًا)",
+    "confirm_password": "يرجى إعادة إدخال كلمة المرور"
+  },
+  "validation": {
+    "minlength": "{len} أحرف على الأقل",
+    "valid_characters": "تتكون من أحرف إنجليزية وأرقام",
+    "must_special_char": "يجب أن تحتوي على رمز خاص",
+    "passwords_match": "كلمتا المرور متطابقتان"
+  },
+  "button": {
+    "send_email_code": "إرسال الرمز",
+    "next": "التالي",
+    "go_back_setp": "رجوع",
+    "submit": "إرسال"
+  },
+  "password_reset_success": "تمت إعادة تعيين كلمة المرور بنجاح",
+  "password_reset_success_desc": "يمكنك الآن تسجيل الدخول بكلمة المرور الجديدة",
+  "rules": {
+    "email_require": "يرجى إدخال بريدك الإلكتروني",
+    "email_invalid": "يرجى إدخال بريد إلكتروني صالح",
+    "email_code_require": "يرجى إدخال رمز التحقق المرسل إلى بريدك الإلكتروني",
+    "code_length": "يجب أن يتكون رمز التحقق من {len} أرقام",
+    "new_pass_require": "يرجى إدخال كلمة مرور جديدة",
+    "new_pass_length": "يجب أن تتكون كلمة المرور من {len} أحرف",
+    "confirm_pass_require": "يرجى تأكيد كلمة المرور",
+    "pass_not_match": "كلمتا المرور غير متطابقتين"
+  },
+  "too_many_requests": "طلبات كثيرة جدًا. يرجى المحاولة مجددًا بعد {s} ثانية",
+  "code_sent_email": "تم إرسال رمز التحقق إلى بريدك الإلكتروني",
+  "email_resend_in": "إعادة الإرسال خلال {seconds} ث"
+}

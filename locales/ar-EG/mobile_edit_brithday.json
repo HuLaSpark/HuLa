@@ -1,0 +1,9 @@
+{
+  "title": "تعديل تاريخ الميلاد",
+  "options": {
+    "display_birthday_tag": "عرض وسم عيد الميلاد",
+    "displsy_age": "عرض العمر",
+    "display_constellation": "عرض البرج الفلكي"
+  },
+  "save_btn": "حفظ"
+}

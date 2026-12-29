@@ -1,0 +1,61 @@
+{
+  "title": "{t}の設定",
+  "type": {
+    "group": "グループ",
+    "single_chat": "トーク"
+  },
+  "group_members_title": "グループのメンバー",
+  "member_count": "{count}人のメンバー",
+  "group_invite_member": "招待",
+  "manage_group_members": "グループメンバーの管理",
+  "search_history": "トーク履歴を検索",
+  "id_card": {
+    "type": {
+      "group": "グループ",
+      "single_chat": "トーク"
+    },
+    "qr_code_label": "{t} / QRコード"
+  },
+  "group_notice": {
+    "title": "お知らせ"
+  },
+  "group_name": "グループ名",
+  "input": {
+    "group_name": "グループのニックネームを入力",
+    "group_alias": "グループでの呼び名を入力",
+    "remark": "この名前は自分にだけ表示されます。"
+  },
+  "group_alias": "グループでの自分の呼び名",
+  "remark": "メモ",
+  "remar_kprivate_visible": "（自分のみ）",
+  "setting_type": "{t}の設定",
+  "silent": "通知をオフ",
+  "pintop": "トップに固定",
+  "delete_chat_history": "トーク履歴を削除",
+  "disband_group": "グループを解散",
+  "leave_group": "グループを退会",
+  "delete_friend": "友だちを削除",
+  "copy_id": "{id}をコピーしました",
+  "confirm_disband_group": "このグループを解散してもよろしいですか？",
+  "confirm_leave_group": "このグループを退会してもよろしいですか？",
+  "confirm_delete_friend": "この友だちを削除してもよろしいですか？",
+  "session_not_exist": "現在のトークは存在しません",
+  "disband_channel_failed": "チャンネルの解散に失敗しました",
+  "group_disbanded": "グループを解散しました",
+  "leave_channel_failed": "チャンネルの退会に失敗しました",
+  "group_left": "グループを退会しました",
+  "get_friend_info_failed": "友だちの情報を取得できませんでした",
+  "delete_friend_success": "友だちを削除しました",
+  "session_not_ready": "現在のトークの情報がまだ準備できていません",
+  "unpinned_success": "固定を解除しました",
+  "pinned_success": "固定しました",
+  "pin_failed": "固定に失敗しました",
+  "group_note_updated": "グループのメモを更新しました",
+  "remark_updated": "{n}のメモを更新しました",
+  "group_name_updated": "グループ名を更新しました",
+  "setting_failed": "設定に失敗しました",
+  "messages_muted": "メッセージをミュートしました",
+  "messages_unmuted": "メッセージのミュートを解除しました",
+  "notifications_silent": "メッセージは受信しますが、通知はオフです",
+  "notifications_enabled": "通知をオンにしました"
+}

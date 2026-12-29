@@ -110,6 +110,14 @@ const langOptions = [
   {
     label: 'Español',
     value: 'es'
+  },
+  {
+    label: 'العربية',
+    value: 'ar-EG'
+  },
+  {
+    label: '日本語',
+    value: 'ja'
   }
 ]
 

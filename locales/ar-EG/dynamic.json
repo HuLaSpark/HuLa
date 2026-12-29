@@ -1,0 +1,109 @@
+{
+  "common": {
+    "loading_title": "جارٍ التحميل...",
+    "loading_desc": "جارٍ جلب تفاصيل المنشور",
+    "image_alt": "صورة",
+    "video_alt": "فيديو",
+    "unknown_user": "مستخدم غير معروف"
+  },
+  "page": {
+    "detail": {
+      "title": "تفاصيل المنشور"
+    },
+    "mobile_title": "المجتمع"
+  },
+  "list": {
+    "empty": "لا توجد منشورات بعد، شارك أول لحظة لك!",
+    "actions": {
+      "publish": "نشر",
+      "refresh": "تحديث",
+      "comment_notice": "إشعارات التعليقات",
+      "like": "إعجاب",
+      "liked": "تم الإعجاب",
+      "comment": "تعليق",
+      "comment_with_count": "التعليقات ({count})"
+    },
+    "permission": {
+      "open": "عام",
+      "part_visible": "مرئي للمحددين",
+      "not_anyone": "مخفي عن المحددين"
+    },
+    "modal": {
+      "add_title": "نشر منشور",
+      "content_placeholder": "شارك شيئًا جديدًا...",
+      "visibility_label": "من يمكنه المشاهدة",
+      "visibility_placeholder": "اختر إعداد الخصوصية",
+      "select_visible": "اختر من يمكنه المشاهدة",
+      "select_hidden": "اختر من لا يمكنه المشاهدة",
+      "select_users": "اختيار المستخدمين",
+      "selected_count": "اختيار المستخدمين (تم اختيار {count})",
+      "user_modal_title": "اختيار المستخدمين",
+      "user_search_placeholder": "ابحث عن المستخدمين...",
+      "comment_notice_title": "إشعارات التعليقات",
+      "comment_notice_empty_title": "لا توجد إشعارات",
+      "comment_notice_empty_desc": "لا توجد تعليقات بعد"
+    },
+    "buttons": {
+      "cancel": "إلغاء",
+      "publish": "نشر",
+      "select_users": "اختيار المستخدمين",
+      "confirm": "تأكيد",
+      "confirm_with_count": "تأكيد ({count})"
+    },
+    "comments": {
+      "more": "عدد التعليقات الأخرى: {count}"
+    },
+    "loading": "جارٍ التحميل...",
+    "load_more": "تحميل المزيد",
+    "loaded_all": "تم تحميل جميع المنشورات"
+  },
+  "detail": {
+    "content": {
+      "view_image": "عرض الصورة كاملة",
+      "video_tag": "فيديو",
+      "video_cta": "انقر للتشغيل"
+    },
+    "stats": {
+      "liked_by": "الإعجابات:",
+      "like": "إعجاب",
+      "liked": "تم الإعجاب",
+      "comments": "التعليقات ({count})"
+    },
+    "actions": {
+      "comment": "تعليق",
+      "reply": "رد",
+      "delete": "حذف"
+    },
+    "dropdown": {
+      "report": "إبلاغ",
+      "delete": "حذف المنشور"
+    },
+    "modal": {
+      "title": "نشر تعليق",
+      "send": "إرسال",
+      "cancel": "إلغاء",
+      "placeholder": "اكتب تعليقك...",
+      "replying": "رد على {name}"
+    },
+    "empty": "المنشور غير موجود أو تمت إزالته"
+  },
+  "messages": {
+    "refresh_success": "تم التحديث",
+    "refresh_fail": "تعذّر التحديث، يرجى إعادة المحاولة",
+    "publish_empty": "يرجى إدخال محتوى المنشور",
+    "publish_select_visible": "اختر من يمكنه المشاهدة",
+    "publish_select_hidden": "اختر من لا يمكنه المشاهدة",
+    "publish_success": "تم نشر المنشور بنجاح!",
+    "publish_fail": "تعذّر النشر، يرجى المحاولة لاحقًا",
+    "delete_success": "تم الحذف",
+    "delete_fail": "تعذّر الحذف، يرجى إعادة المحاولة",
+    "copy_success": "تم نسخ الرابط",
+    "report_todo": "ميزة الإبلاغ قيد التطوير",
+    "like_fail": "تعذّر تنفيذ الإجراء، يرجى إعادة المحاولة",
+    "comment_empty": "يرجى إدخال تعليقك",
+    "comment_fail": "تعذّر إرسال التعليق، يرجى إعادة المحاولة",
+    "comment_delete_fail": "تعذّر الحذف، يرجى إعادة المحاولة",
+    "detail_missing": "المنشور غير موجود أو تمت إزالته",
+    "detail_fetch_fail": "تعذّر جلب تفاصيل المنشور"
+  }
+}

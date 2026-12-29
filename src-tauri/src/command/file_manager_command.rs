@@ -114,10 +114,26 @@ pub async fn query_files(
         }
     };
 
+    // 收集昵称缺失消息的发送者 uid，批量构建 uid -> (name, avatar) 映射作为回退数据源
+    let missing_uids: Vec<String> = messages
+        .iter()
+        .filter(|m| {
+            m.message
+                .nickname
+                .as_deref()
+                .map(|n| n.trim().is_empty())
+                .unwrap_or(true)
+        })
+        .map(|m| m.message.uid.clone())
+        .collect::<std::collections::HashSet<_>>()
+        .into_iter()
+        .collect();
+    let user_info_map = build_user_info_map(&db, &login_uid, &missing_uids).await?;
+
     // 转换为文件信息
     let file_infos: Vec<FileInfo> = messages
         .into_iter()
-        .filter_map(|msg| convert_message_to_file_info(msg))
+        .filter_map(|msg| convert_message_to_file_info(msg, &user_info_map))
         .collect();
 
     // 提取用户列表
@@ -246,7 +262,10 @@ async fn query_files_by_sessions(
 }
 
 /// 将消息转换为文件信息
-fn convert_message_to_file_info(record: MessageWithThumbnail) -> Option<FileInfo> {
+fn convert_message_to_file_info(
+    record: MessageWithThumbnail,
+    user_info_map: &std::collections::HashMap<String, UserInfo>,
+) -> Option<FileInfo> {
     let MessageWithThumbnail {
         message,
         thumbnail_path,
@@ -288,10 +307,27 @@ fn convert_message_to_file_info(record: MessageWithThumbnail) -> Option<FileInfo
                 let file_type = get_file_type_from_message_type(message_type);
                 let upload_time = message.send_time.unwrap_or(0);
 
+                // 消息记录缺失昵称时（如自己发送的消息，send_msg 落库时 nickname 为 None），
+                // 回退到本地 im_user / im_room_member 表查询发送者信息
+                let fallback_info = user_info_map.get(&message.uid);
+                let sender_name = message
+                    .nickname
+                    .clone()
+                    .filter(|name| !name.trim().is_empty())
+                    .or_else(|| {
+                        fallback_info
+                            .and_then(|info| (!info.name.trim().is_empty()).then(|| info.name.clone()))
+                    })
+                    .unwrap_or_else(|| "未知用户".to_string());
+
                 let sender = UserInfo {
                     id: message.uid.clone(),
-                    name: message.nickname.clone().unwrap_or("未知用户".to_string()),
-                    avatar: "/avatars/default.jpg".to_string(),
+                    name: sender_name,
+                    avatar: fallback_info
+                        .and_then(|info| {
+                            (!info.avatar.trim().is_empty()).then(|| info.avatar.clone())
+                        })
+                        .unwrap_or_else(|| "/avatars/default.jpg".to_string()),
                     is_online: None,
                 };
 
@@ -326,6 +362,63 @@ fn convert_message_to_file_info(record: MessageWithThumbnail) -> Option<FileInfo
 
     info!("无法转换消息为文件信息");
     None
+}
+
+/// 批量查询本地用户信息，构建 uid -> UserInfo 映射，用于消息昵称缺失时的回退显示
+///
+/// 数据来源：
+/// - `im_user`：当前登录用户信息（登录时由 save_user_info 写入）
+/// - `im_room_member`：好友/群成员信息（消息同步时写入）
+async fn build_user_info_map(
+    db: &sea_orm::DatabaseConnection,
+    login_uid: &str,
+    uids: &[String],
+) -> Result<std::collections::HashMap<String, UserInfo>, String> {
+    let mut user_info_map: std::collections::HashMap<String, UserInfo> =
+        std::collections::HashMap::new();
+    if uids.is_empty() {
+        return Ok(user_info_map);
+    }
+
+    // 查询 im_user 表（主要覆盖当前登录用户）
+    let users = entity::im_user::Entity::find()
+        .filter(entity::im_user::Column::Id.is_in(uids.iter().cloned()))
+        .all(db)
+        .await
+        .map_err(|e| format!("查询用户信息失败: {}", e))?;
+    for user in users {
+        user_info_map.insert(
+            user.id.clone(),
+            UserInfo {
+                id: user.id.clone(),
+                name: user.name.clone().unwrap_or_default(),
+                avatar: user.avatar.clone().unwrap_or_default(),
+                is_online: None,
+            },
+        );
+    }
+
+    // 查询 im_room_member 表（覆盖好友与群成员）
+    let members = entity::im_room_member::Entity::find()
+        .filter(entity::im_room_member::Column::LoginUid.eq(login_uid))
+        .filter(entity::im_room_member::Column::Uid.is_in(uids.iter().cloned()))
+        .all(db)
+        .await
+        .map_err(|e| format!("查询房间成员信息失败: {}", e))?;
+    for member in members {
+        if let Some(uid) = member.uid.clone() {
+            user_info_map
+                .entry(uid)
+                .or_insert_with(|| UserInfo {
+                    id: member.uid.clone().unwrap_or_default(),
+                    name: member.name.clone(),
+                    avatar: member.avatar.clone().unwrap_or_default(),
+                    is_online: None,
+                });
+        }
+    }
+
+    Ok(user_info_map)
 }
 
 /// 从消息体中解析文件大小字段

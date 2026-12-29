@@ -1,0 +1,9 @@
+{
+  "title": "誕生日を編集",
+  "options": {
+    "display_birthday_tag": "誕生日タグを表示",
+    "displsy_age": "年齢を表示",
+    "display_constellation": "星座を表示"
+  },
+  "save_btn": "保存"
+}

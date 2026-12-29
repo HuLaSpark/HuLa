@@ -1,0 +1,109 @@
+{
+  "common": {
+    "loading_title": "読み込み中...",
+    "loading_desc": "投稿の詳細を取得しています",
+    "image_alt": "画像",
+    "video_alt": "動画",
+    "unknown_user": "不明なユーザー"
+  },
+  "page": {
+    "detail": {
+      "title": "投稿の詳細"
+    },
+    "mobile_title": "コミュニティ"
+  },
+  "list": {
+    "empty": "投稿はまだありません。最初の出来事をシェアしましょう！",
+    "actions": {
+      "publish": "投稿",
+      "refresh": "更新",
+      "comment_notice": "通知",
+      "like": "いいね",
+      "liked": "いいね済み",
+      "comment": "コメント",
+      "comment_with_count": "コメント（{count}）"
+    },
+    "permission": {
+      "open": "全体に公開",
+      "part_visible": "一部のユーザーに公開",
+      "not_anyone": "一部のユーザーに非公開"
+    },
+    "modal": {
+      "add_title": "投稿する",
+      "content_placeholder": "新しいことをシェアしましょう...",
+      "visibility_label": "公開範囲",
+      "visibility_placeholder": "公開範囲を選択",
+      "select_visible": "公開するユーザーを選択",
+      "select_hidden": "公開しないユーザーを選択",
+      "select_users": "ユーザーを選択",
+      "selected_count": "ユーザーを選択（{count}人選択中）",
+      "user_modal_title": "ユーザーを選択",
+      "user_search_placeholder": "ユーザーを検索...",
+      "comment_notice_title": "コメントの通知",
+      "comment_notice_empty_title": "通知はありません",
+      "comment_notice_empty_desc": "コメントはまだありません"
+    },
+    "buttons": {
+      "cancel": "キャンセル",
+      "publish": "投稿",
+      "select_users": "ユーザーを選択",
+      "confirm": "OK",
+      "confirm_with_count": "OK（{count}）"
+    },
+    "comments": {
+      "more": "ほか{count}件のコメント"
+    },
+    "loading": "読み込み中...",
+    "load_more": "さらに読み込む",
+    "loaded_all": "すべての投稿を読み込みました"
+  },
+  "detail": {
+    "content": {
+      "view_image": "画像を拡大表示",
+      "video_tag": "動画",
+      "video_cta": "タップして再生"
+    },
+    "stats": {
+      "liked_by": "いいねしたユーザー：",
+      "like": "いいね",
+      "liked": "いいね済み",
+      "comments": "コメント（{count}）"
+    },
+    "actions": {
+      "comment": "コメント",
+      "reply": "返信",
+      "delete": "削除"
+    },
+    "dropdown": {
+      "report": "通報",
+      "delete": "投稿を削除"
+    },
+    "modal": {
+      "title": "コメントを投稿",
+      "send": "送信",
+      "cancel": "キャンセル",
+      "placeholder": "コメントを入力...",
+      "replying": "{name}さんに返信中"
+    },
+    "empty": "投稿が見つからないか、削除されました"
+  },
+  "messages": {
+    "refresh_success": "更新しました",
+    "refresh_fail": "更新に失敗しました。もう一度お試しください",
+    "publish_empty": "投稿の内容を入力してください",
+    "publish_select_visible": "公開するユーザーを選択してください",
+    "publish_select_hidden": "公開しないユーザーを選択してください",
+    "publish_success": "投稿しました！",
+    "publish_fail": "投稿に失敗しました。しばらくしてからもう一度お試しください",
+    "delete_success": "削除しました",
+    "delete_fail": "削除に失敗しました。もう一度お試しください",
+    "copy_success": "リンクをコピーしました",
+    "report_todo": "通報機能は開発中です",
+    "like_fail": "操作に失敗しました。もう一度お試しください",
+    "comment_empty": "コメントを入力してください",
+    "comment_fail": "コメントの投稿に失敗しました。もう一度お試しください",
+    "comment_delete_fail": "削除に失敗しました。もう一度お試しください",
+    "detail_missing": "投稿が見つからないか、削除されました",
+    "detail_fetch_fail": "投稿の詳細を取得できませんでした"
+  }
+}

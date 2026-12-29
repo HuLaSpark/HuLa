@@ -1,0 +1,89 @@
+{
+  "navigation": {
+    "title": "تصنيفات الملفات",
+    "items": {
+      "myFiles": "ملفاتي",
+      "senders": "حسب المرسل",
+      "sessions": "حسب المحادثة",
+      "groups": "حسب المجموعة",
+      "default": "الملفات"
+    }
+  },
+  "search": {
+    "placeholder": {
+      "default": "ابحث في الملفات",
+      "myFiles": "ابحث في ملفاتي",
+      "senders": "ابحث في ملفات المرسل",
+      "sessions": "ابحث في ملفات المحادثة",
+      "groups": "ابحث في ملفات المجموعة"
+    },
+    "clear": "مسح البحث",
+    "showAllUsers": "عرض جميع المستخدمين"
+  },
+  "header": {
+    "titles": {
+      "myFiles": "ملفاتي",
+      "senders": "مجمّعة حسب المرسل",
+      "sessions": "مجمّعة حسب المحادثة",
+      "groups": "مجمّعة حسب المجموعة",
+      "default": "قائمة الملفات"
+    },
+    "subtitle": {
+      "userFiles": "ملفات {name} · عدد العناصر: {total}",
+      "search": "عدد الملفات المطابقة: {total}",
+      "total": "إجمالي الملفات: {total}"
+    }
+  },
+  "list": {
+    "fileCount": "عدد الملفات: {count}",
+    "meta": {
+      "from": "من:"
+    }
+  },
+  "empty": {
+    "search": "لا توجد ملفات ذات صلة",
+    "userHasNoFiles": "لا توجد ملفات لدى {name}",
+    "default": "لا توجد ملفات",
+    "senders": "لا توجد ملفات مرسلة",
+    "sessions": "لا توجد ملفات في المحادثات",
+    "groups": "لا توجد ملفات في المجموعات"
+  },
+  "notifications": {
+    "saveFileSuccess": "تم حفظ الملف بنجاح",
+    "saveFileFail": "تعذّر حفظ الملف",
+    "saveVideoSuccess": "تم حفظ الفيديو بنجاح",
+    "saveVideoFail": "تعذّر حفظ الفيديو"
+  },
+  "common": {
+    "unknownUser": "مستخدم غير معروف",
+    "unknown": "غير معروف",
+    "loading": "جارٍ التحميل"
+  },
+  "userList": {
+    "searchPlaceholder": {
+      "default": "بحث",
+      "senders": "ابحث عن المرسلين",
+      "sessions": "ابحث في المحادثات",
+      "groups": "ابحث في المجموعات"
+    },
+    "sectionTitle": {
+      "default": "القائمة ({count})",
+      "senders": "المرسلون ({count})",
+      "sessions": "المحادثات ({count})",
+      "groups": "المجموعات ({count})"
+    },
+    "allOptions": {
+      "default": "الكل",
+      "senders": "جميع المرسلين",
+      "sessions": "جميع المحادثات",
+      "groups": "جميع المجموعات"
+    },
+    "empty": {
+      "default": "لا توجد عناصر مطابقة",
+      "senders": "لا يوجد مرسلون مطابقون",
+      "sessions": "لا توجد محادثات مطابقة",
+      "groups": "لا توجد مجموعات مطابقة"
+    },
+    "memberCount": "عدد الأعضاء: {count}"
+  }
+}

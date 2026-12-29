@@ -1,0 +1,18 @@
+{
+  "search": {
+    "placeholder": "トーク履歴を検索"
+  },
+  "tabs": {
+    "all": "すべて",
+    "imageVideo": "写真・動画",
+    "file": "ファイル"
+  },
+  "datePicker": {
+    "placeholder": "期間を選択",
+    "start": "開始日",
+    "end": "終了日"
+  },
+  "empty": {
+    "noData": "トーク履歴はまだありません"
+  }
+}

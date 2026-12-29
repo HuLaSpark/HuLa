@@ -1,0 +1,31 @@
+{
+  "common": {
+    "confirm": "OK",
+    "cancel": "キャンセル"
+  },
+  "actionBar": {
+    "always_on_top": {
+      "enabled": "最前面表示を解除",
+      "disabled": "最前面に固定"
+    },
+    "close_prompt": {
+      "title": "トレイに最小化しますか？それともアプリを終了しますか？",
+      "hide_to_tray": "システムトレイに最小化",
+      "exit_app": "アプリを終了",
+      "no_prompt": "今後は表示しない"
+    }
+  },
+  "avatarCropper": {
+    "title": "アイコンを切り抜き",
+    "preview": {
+      "round": "円形のプレビュー",
+      "square": "角丸四角形のプレビュー"
+    },
+    "uploading": "アップロード中..."
+  },
+  "announcementCard": {
+    "title": "お知らせ",
+    "viewDetail": "詳細を見る",
+    "windowTitle": "グループのお知らせを見る"
+  }
+}

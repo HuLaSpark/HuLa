@@ -1,0 +1,23 @@
+{
+  "title": "プロフィール",
+  "nickname": "ニックネーム",
+  "gender": "性別",
+  "brithday": "誕生日",
+  "region": "地域",
+  "phone": "電話番号",
+  "bio": "自己紹介",
+  "placeholder": {
+    "nickname": "ニックネームを入力",
+    "gender": "タップして性別を選択",
+    "brithday": "誕生日を選択してください",
+    "region": "タップして地域を選択",
+    "phone": "電話番号を入力",
+    "bio": "自己紹介を入力してください"
+  },
+  "save_btn": "保存",
+  "change_avatar": "変更",
+  "genders": {
+    "male": "男性",
+    "female": "女性"
+  }
+}

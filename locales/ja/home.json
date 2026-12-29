@@ -1,0 +1,489 @@
+{
+  "search_suggestions": "検索候補",
+  "search_guide": "検索ボックスで検索してください",
+  "no_search_results": "該当する結果はありません",
+  "search_result": "検索結果",
+  "search_history": "検索履歴",
+  "search_input_placeholder": "検索",
+  "clear_search_history": "クリア",
+  "loading": {
+    "app": "アプリを読み込み中...",
+    "left_panel": "左パネルを読み込み中...",
+    "data": "データを読み込み中...",
+    "right_panel": "右パネルを読み込み中..."
+  },
+  "action": {
+    "message": "メッセージ",
+    "message_short_title": "メッセージ",
+    "contact": "友だち",
+    "contact_short_title": "友だち",
+    "file_manager": "ファイル管理",
+    "file_manager_short_title": "ファイル",
+    "favorite": "お気に入り",
+    "favorite_short_title": "お気に入り",
+    "plugin": "プラグイン",
+    "plugin_manage": "プラグイン管理",
+    "more": "その他",
+    "opened": "開いています",
+    "start_group_chat": "グループトークを開始",
+    "add_friend_or_group": "友だち／グループを追加"
+  },
+  "plugins": {
+    "dynamic": "タイムライン",
+    "dynamic_short_title": "タイムライン",
+    "chatbot": "チャットボット",
+    "chatbot_short_title": "チャットボット",
+    "status": {
+      "builtin": "標準搭載",
+      "uninstalling": "アンインストール中"
+    },
+    "actions": {
+      "install": "インストール",
+      "pin": "サイドバーに固定",
+      "unpin": "固定を解除",
+      "uninstall": "アンインストール"
+    }
+  },
+  "search_window": {
+    "title": "全体検索",
+    "tabs": {
+      "recommend": "おすすめ",
+      "user": "友だちを探す",
+      "group": "グループを探す"
+    },
+    "placeholder": {
+      "recommend": "キーワードを入力して探す",
+      "user": "ニックネームで検索して友だちを追加",
+      "group": "グループIDを入力してグループを探す"
+    },
+    "labels": {
+      "account": "アカウント：{account}"
+    },
+    "tooltip": {
+      "copy_account": "アカウントをコピー",
+      "bound_gitee": "Gitee連携済み",
+      "bound_github": "GitHub連携済み",
+      "bound_gitcode": "GitCode連携済み"
+    },
+    "empty": {
+      "no_result": "該当する結果はありません",
+      "prompt": "キーワードを入力して検索してください"
+    },
+    "notification": {
+      "copy_success": "{account}をコピーしました",
+      "search_fail": "検索に失敗しました"
+    },
+    "buttons": {
+      "add": "追加",
+      "message": "メッセージ",
+      "edit_profile": "プロフィールを編集"
+    },
+    "modal": {
+      "add_friend": "友だち追加のリクエスト",
+      "add_group": "グループ参加のリクエスト"
+    }
+  },
+  "chat_details": {
+    "single": {
+      "empty_signature": "このユーザーはまだ自己紹介を書いていません",
+      "region": "地域：{place}",
+      "unknown": "不明",
+      "badge_label": "バッジ：",
+      "call_only_single": "音声通話・ビデオ通話は1対1のトークでのみ利用できます",
+      "friend_info_missing": "友だちの情報を読み込めません",
+      "footer": {
+        "audio_call": "音声通話",
+        "video_call": "ビデオ通話"
+      }
+    },
+    "group": {
+      "official_badge": "公式グループ",
+      "id": "グループID {account}",
+      "copy": "コピー",
+      "copy_success": "{account}をコピーしました",
+      "info_missing": "グループの情報を読み込めません",
+      "remark": {
+        "label": "グループのメモ",
+        "placeholder": "メモを入力",
+        "empty": "グループのメモを設定",
+        "success": "グループのメモを更新しました",
+        "fail": "グループのメモの更新に失敗しました"
+      },
+      "nickname": {
+        "label": "自分のニックネーム",
+        "placeholder": "ニックネームを入力",
+        "empty": "未設定",
+        "success": "ニックネームを更新しました",
+        "fail": "ニックネームの更新に失敗しました"
+      },
+      "announcement": {
+        "label": "お知らせ",
+        "empty": "未設定",
+        "window_title": "お知らせを見る"
+      },
+      "members": {
+        "count": "メンバー（{count}）",
+        "online": "オンライン {count}"
+      }
+    },
+    "actions": {
+      "message": "メッセージ"
+    },
+    "window": {
+      "image_viewer": "画像ビューアー"
+    }
+  },
+  "chat_reaction": {
+    "like": "いいね",
+    "unsatisfied": "残念",
+    "heart": "ハート",
+    "angry": "怒り",
+    "party": "お祝い",
+    "rocket": "ロケット",
+    "lol": "笑",
+    "clap": "拍手",
+    "flower": "花",
+    "bomb": "爆弾",
+    "question": "困惑",
+    "victory": "勝利",
+    "light": "ひらめき",
+    "red_envelope": "お年玉"
+  },
+  "chat_header": {
+    "bot_tag": "アシスタント",
+    "status_abnormal": "友だちの状態を取得できません",
+    "toolbar": {
+      "audio_call": "音声通話",
+      "video_call": "ビデオ通話",
+      "screen_share": "画面共有",
+      "remote_assist": "リモートアシスト",
+      "invite_to_group": "グループに招待",
+      "start_group_chat": "グループトークを開始"
+    },
+    "sidebar": {
+      "single": {
+        "pin": "トップに固定",
+        "mute": "通知をオフ",
+        "shield": "ユーザーをブロック",
+        "delete_history": "トーク履歴を削除",
+        "delete_friend": "友だちを削除",
+        "report": "迷惑行為を受けましたか？このユーザーを通報"
+      },
+      "group": {
+        "name_placeholder": "グループ名を入力（12文字まで）",
+        "official_badge": "公式グループ",
+        "copy": "コピー",
+        "qr": "QR",
+        "members": "グループのメンバー",
+        "channel_members": "チャンネルのメンバー",
+        "my_name": "自分のニックネーム",
+        "remark": "グループのメモ",
+        "remark_desc": "（自分にだけ表示されます）",
+        "settings": {
+          "title": "グループの設定",
+          "pin": "トップに固定",
+          "mute": "通知をオフ",
+          "scan": "QRコードでの参加を許可"
+        },
+        "message_settings": {
+          "title": "メッセージの設定"
+        },
+        "manage_members": "メンバーを管理",
+        "delete_history": "トーク履歴を削除",
+        "dissolve": "グループを解散",
+        "exit": "グループを退会",
+        "report": "迷惑行為を受けましたか？このグループを通報"
+      }
+    },
+    "message_setting": {
+      "receive_no_alert": "通知せずに受信",
+      "shield": "メッセージをブロック"
+    },
+    "modal": {
+      "confirm": "OK",
+      "cancel": "キャンセル",
+      "invite_friends": "友だちを招待",
+      "tips": {
+        "delete_friend": "この友だちを削除しますか？",
+        "dissolve_group": "このグループを解散しますか？",
+        "exit_group": "このグループを退会しますか？",
+        "rename_group": "グループ名を{name}に変更しますか？",
+        "update_info": "グループ情報の変更を保存しますか？",
+        "delete_history": "この端末のトーク履歴を削除しますか？"
+      }
+    },
+    "qr": {
+      "tip": "QRコードをスキャンして参加",
+      "group_id_label": "グループID：",
+      "actions": {
+        "forward": "転送",
+        "copy_group_id": "グループIDをコピー",
+        "save_image": "画像を保存"
+      },
+      "toast": {
+        "group_id_copied": "グループIDをコピーしました",
+        "save_success": "画像を保存しました",
+        "save_failed": "保存に失敗しました"
+      }
+    },
+    "toast": {
+      "copy_success": "{account}をコピーしました",
+      "group_info_updated": "グループ情報を更新しました",
+      "group_info_update_failed": "グループ情報の更新に失敗しました",
+      "todo": "近日公開",
+      "pin_on": "固定しました",
+      "pin_off": "固定を解除しました",
+      "pin_failed": "固定に失敗しました",
+      "mute_on": "通知をオフにしました",
+      "mute_off": "通知をオンにしました",
+      "shield_on": "メッセージをブロックしました",
+      "shield_off": "メッセージのブロックを解除しました",
+      "action_failed": "操作に失敗しました",
+      "group_name_empty": "グループ名を入力してください",
+      "group_name_too_long": "グループ名は12文字以内で入力してください",
+      "delete_history_success": "トーク履歴を削除しました",
+      "delete_history_failed": "トーク履歴の削除に失敗しました",
+      "delete_friend_success": "友だちを削除しました",
+      "dissolve_not_allowed": "チャンネルは解散できません",
+      "dissolve_success": "グループを解散しました",
+      "exit_not_allowed": "チャンネルは退会できません",
+      "exit_success": "グループを退会しました",
+      "group_name_update_failed": "グループ名の変更に失敗しました"
+    }
+  },
+  "manage_group_member": {
+    "title": "グループメンバーの管理",
+    "search_placeholder_mobile": "メンバーを検索～",
+    "search_placeholder_pc": "グループのメンバーを検索",
+    "selected_count": "{count}人のメンバーを選択中",
+    "remove_button": "グループから退会させる",
+    "dialog_negative": "キャンセル",
+    "dialog_positive": "OK",
+    "remove_confirm": "{count}人のメンバーを退会させますか？",
+    "channel_not_allowed": "チャンネルではメンバーを退会させられません",
+    "select_member_warning": "退会させるメンバーを選択してください",
+    "remove_success": "{count}人のメンバーを退会させました",
+    "remove_failed": "メンバーの退会に失敗しました。もう一度お試しください",
+    "confirm_remove_title": "退会の確認",
+    "channel_manage_unsupported": "チャンネルではメンバー管理を利用できません"
+  },
+  "profile_card": {
+    "online_status": "オンライン状況",
+    "status": {
+      "online": "オンライン",
+      "offline": "オフライン"
+    },
+    "labels": {
+      "account": "アカウント",
+      "location": "地域",
+      "badges": "バッジ",
+      "activities": "アクティビティ"
+    },
+    "location_unknown": "不明",
+    "tooltip": {
+      "copy_account": "アカウントをコピー",
+      "bound_gitee": "Gitee連携済み",
+      "bound_github": "GitHub連携済み",
+      "bound_gitcode": "GitCode連携済み"
+    },
+    "buttons": {
+      "edit": "プロフィールを編集",
+      "message": "メッセージ",
+      "add_friend": "友だちを追加"
+    },
+    "notification": {
+      "copy_success": "{account}をコピーしました"
+    },
+    "modal": {
+      "add_friend": "友だち追加のリクエスト"
+    },
+    "developer_badge": "HuLa開発者"
+  },
+  "profile_edit": {
+    "title": "プロフィールを編集",
+    "avatar": {
+      "change": "アイコンを変更",
+      "tips": "推奨サイズは180x180px。JPG、PNG、WEBP形式で、500KB以下のファイルに対応しています"
+    },
+    "badge": {
+      "current": "着用中のバッジ：",
+      "wear": "着用する"
+    },
+    "form": {
+      "nickname": {
+        "label": "ニックネーム",
+        "placeholder": "ニックネームを入力",
+        "remaining": "ニックネームの変更可能回数：{count}"
+      }
+    },
+    "actions": {
+      "save": "保存"
+    },
+    "toast": {
+      "avatar_update_success": "アイコンを更新しました"
+    }
+  },
+  "chat_sidebar": {
+    "announcement": {
+      "title": "グループのお知らせ",
+      "load_failed": "お知らせを読み込めませんでした。もう一度お試しください",
+      "default": "機密情報の共有はお控えください。インターネット関連の法令を守ってご利用ください。違反したメッセージは削除されます。",
+      "window": {
+        "add": "お知らせを追加",
+        "view": "お知らせを見る"
+      }
+    },
+    "actions": {
+      "retry": "再試行"
+    },
+    "online_members": "オンラインのメンバー {count}",
+    "search": {
+      "placeholder": "検索"
+    },
+    "roles": {
+      "owner": "オーナー",
+      "admin": "管理者"
+    }
+  },
+  "about": {
+    "version": "バージョン：{version}（{arch}）",
+    "device": "デバイス：{type}{version}",
+    "copyright": "Copyright © {start}-{end} HuLaSpark",
+    "rights": "All Rights Reserved."
+  },
+  "apply_list": {
+    "friend_notice": "友だちリクエスト",
+    "group_notice": "グループの通知",
+    "you": "あなた",
+    "unknown_user": "不明なユーザー",
+    "message_label": "メッセージ：",
+    "handler_label": "対応者：{name}",
+    "accept": "承認",
+    "status": {
+      "accepted": "承認済み",
+      "rejected": "拒否済み",
+      "ignored": "無視済み",
+      "rejected_by_other": "相手が拒否しました",
+      "pending": "確認待ち"
+    },
+    "friend": {
+      "accepted_you": "リクエストが承認されました",
+      "pending": "確認待ち",
+      "request": "あなたを友だちに追加したいとのことです"
+    },
+    "group": {
+      "loading": "読み込み中...",
+      "apply": "[{group}]への参加をリクエスト",
+      "invite": "{name}さんを[{group}]に招待",
+      "invite_confirmed": "[{group}]に参加しました",
+      "invite_you": "[{group}]に招待されました",
+      "kicked": "{operator}さんにより[{group}]から退会させられました",
+      "set_admin": "[{group}]の管理者に設定されました",
+      "remove_admin": "[{group}]の管理者権限が解除されました"
+    },
+    "dropdown": {
+      "reject": "拒否",
+      "ignore": "無視"
+    },
+    "empty_friend": "友だちリクエストはありません",
+    "empty_group": "グループの通知はありません"
+  },
+  "chat_main": {
+    "network_offline": "ネットワークに接続できません。設定を確認してください",
+    "network_connecting": "サーバーに接続中...",
+    "network_ws_offline": "サーバーとの接続が切れました。再接続しています",
+    "copy": {
+      "empty": "コピーする内容がありません",
+      "image_processing": "{format}画像をPNGに変換中...",
+      "image_success": "画像をクリップボードにコピーしました",
+      "image_convert_success": "画像をPNGに変換してコピーしました",
+      "selected_success": "選択したテキストをコピーしました",
+      "message_success": "メッセージをコピーしました",
+      "unknown_error": "コピーに失敗しました。しばらくしてからもう一度お試しください"
+    },
+    "feature": {
+      "coming_soon": "この機能は開発中です"
+    },
+    "translate": {
+      "empty": "翻訳する内容がありません"
+    },
+    "file": {
+      "missing_local": "ファイルがこの端末に見つかりません。先にダウンロードしてください",
+      "show_failed": "フォルダーでファイルを表示できません",
+      "download_prompt": "ファイルがまだダウンロードされていません。先にダウンロードしてください",
+      "download_success": "ファイルをダウンロードしました",
+      "download_failed": "ファイルのダウンロードに失敗しました。もう一度お試しください",
+      "save_success": "ファイルをこの端末に保存しました",
+      "save_failed": "ファイルの保存に失敗しました。もう一度お試しください"
+    },
+    "image": {
+      "fetch_failed": "画像のURLを取得できませんでした",
+      "locate_failed": "現在、この画像の場所を特定できません",
+      "download_prompt": "画像がダウンロードされていないため、この端末に保存しています...",
+      "save_success": "画像をこの端末に保存しました",
+      "save_failed": "画像の保存に失敗しました",
+      "download_failed": "画像のダウンロードに失敗しました。もう一度お試しください"
+    },
+    "delete": {
+      "invalid_session": "このメッセージのトークを特定できません",
+      "confirm": "削除したメッセージは履歴から消えます。続行しますか？",
+      "success": "メッセージを削除しました"
+    },
+    "announcement": {
+      "view_all": "すべて見る"
+    },
+    "no_more": "これ以上メッセージはありません",
+    "new_messages": "新着メッセージ{count}件",
+    "confirm": "OK",
+    "cancel": "キャンセル",
+    "group_nickname": {
+      "title": "グループ内のニックネームを編集",
+      "placeholder": "グループ内のニックネームを入力",
+      "error": {
+        "empty": "グループ内のニックネームを入力してください",
+        "invalid_room": "グループの情報が無効です"
+      }
+    },
+    "toast": {
+      "searching": "メッセージを検索中...",
+      "not_found": "履歴を読み込めませんでした。もう一度お試しください",
+      "multi_select_mobile": "モバイルではメッセージの複数選択は利用できません",
+      "disbanded_group": "このグループは解散されました"
+    }
+  },
+  "friends_list": {
+    "notice": {
+      "friend": "友だちの通知",
+      "group": "グループの通知"
+    },
+    "tabs": {
+      "friend": "友だち",
+      "group": "グループ"
+    },
+    "collapse": {
+      "friend": "友だち",
+      "group": "参加中のグループ"
+    },
+    "bot_tag": "アシスタント",
+    "status": {
+      "online": "オンライン",
+      "offline": "オフライン"
+    },
+    "menu": {
+      "add_group": "カテゴリを追加",
+      "rename_group": "カテゴリ名を変更",
+      "delete_group": "カテゴリを削除"
+    }
+  },
+  "create_group": {
+    "title": "グループトークを作成",
+    "action": "作成",
+    "success": "グループトークを作成しました",
+    "fail": "グループトークの作成に失敗しました",
+    "required_tag": "必須"
+  },
+  "file_drop": {
+    "title": "ドロップしてファイルを送信",
+    "desc": "画像やファイルをドラッグ＆ドロップすると、現在のトークに送信されます"
+  }
+}

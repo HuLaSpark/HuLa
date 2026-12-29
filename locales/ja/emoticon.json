@@ -1,0 +1,21 @@
+{
+  "recent": {
+    "title": "最近使った絵文字"
+  },
+  "tabs": {
+    "emoji": "絵文字",
+    "favorites": "お気に入り"
+  },
+  "favorites": {
+    "title": "マイスタンプ",
+    "empty": "スタンプはまだありません",
+    "delete": "削除",
+    "deleteSuccess": "スタンプを削除しました",
+    "deleteFail": "スタンプの削除に失敗しました"
+  },
+  "categories": {
+    "expression": "顔の絵文字",
+    "animal": "動物の絵文字",
+    "gesture": "ジェスチャーの絵文字"
+  }
+}

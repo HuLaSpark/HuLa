@@ -1,0 +1,89 @@
+{
+  "navigation": {
+    "title": "ファイルの分類",
+    "items": {
+      "myFiles": "自分のファイル",
+      "senders": "送信者別",
+      "sessions": "トーク別",
+      "groups": "グループ別",
+      "default": "ファイル"
+    }
+  },
+  "search": {
+    "placeholder": {
+      "default": "ファイルを検索",
+      "myFiles": "自分のファイルを検索",
+      "senders": "送信者のファイルを検索",
+      "sessions": "トークのファイルを検索",
+      "groups": "グループのファイルを検索"
+    },
+    "clear": "検索をクリア",
+    "showAllUsers": "すべてのユーザーを表示"
+  },
+  "header": {
+    "titles": {
+      "myFiles": "自分のファイル",
+      "senders": "送信者別に表示",
+      "sessions": "トーク別に表示",
+      "groups": "グループ別に表示",
+      "default": "ファイル一覧"
+    },
+    "subtitle": {
+      "userFiles": "{name}さんのファイル · {total}件",
+      "search": "{total}件のファイルが見つかりました",
+      "total": "合計{total}件のファイル"
+    }
+  },
+  "list": {
+    "fileCount": "{count}件のファイル",
+    "meta": {
+      "from": "送信者："
+    }
+  },
+  "empty": {
+    "search": "該当するファイルはありません",
+    "userHasNoFiles": "{name}さんのファイルはありません",
+    "default": "ファイルはありません",
+    "senders": "送信者のファイルはありません",
+    "sessions": "トークのファイルはありません",
+    "groups": "グループのファイルはありません"
+  },
+  "notifications": {
+    "saveFileSuccess": "ファイルを保存しました",
+    "saveFileFail": "ファイルの保存に失敗しました",
+    "saveVideoSuccess": "動画を保存しました",
+    "saveVideoFail": "動画の保存に失敗しました"
+  },
+  "common": {
+    "unknownUser": "不明なユーザー",
+    "unknown": "不明",
+    "loading": "読み込み中"
+  },
+  "userList": {
+    "searchPlaceholder": {
+      "default": "検索",
+      "senders": "送信者を検索",
+      "sessions": "トークを検索",
+      "groups": "グループを検索"
+    },
+    "sectionTitle": {
+      "default": "一覧（{count}）",
+      "senders": "送信者（{count}）",
+      "sessions": "トーク（{count}）",
+      "groups": "グループ（{count}）"
+    },
+    "allOptions": {
+      "default": "すべて",
+      "senders": "すべての送信者",
+      "sessions": "すべてのトーク",
+      "groups": "すべてのグループ"
+    },
+    "empty": {
+      "default": "該当する項目はありません",
+      "senders": "該当する送信者はいません",
+      "sessions": "該当するトークはありません",
+      "groups": "該当するグループはありません"
+    },
+    "memberCount": "{count}人のメンバー"
+  }
+}

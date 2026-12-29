@@ -1,0 +1,22 @@
+{
+  "menu": {
+    "select_all": "すべて選択",
+    "save_as": "名前を付けて保存",
+    "paste": "貼り付け",
+    "copy": "コピー",
+    "cut": "切り取り"
+  },
+  "send": "送信",
+  "placeholder": "やさしい言葉は心を温め、きつい言葉は心を傷つけます。",
+  "send_or_newline": "{send}で送信／{newline}で改行",
+  "file": "ファイル",
+  "image": "画像",
+  "voice": "音声",
+  "location": "位置情報",
+  "chat_history": "トーク履歴",
+  "screenshot": "スクリーンショット",
+  "screenshot_hide_curr_window": "撮影中はウィンドウを隠す",
+  "relation": {
+    "not_friends": "友だちではなくなりました。"
+  }
+}
