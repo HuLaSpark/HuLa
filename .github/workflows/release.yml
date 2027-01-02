@@ -77,6 +77,8 @@ jobs:
           - platform: 'windows-11-arm'
             args: ''
 
+    # Windows ARM64 构建失败时，不影响其他平台发布
+    continue-on-error: ${{ matrix.platform == 'windows-11-arm' }}
     runs-on: ${{ matrix.platform }}
     steps:
       - uses: actions/checkout@v4
@@ -170,6 +172,7 @@ jobs:
           cache: 'pnpm'
 
       - name: Install dependencies
+        timeout-minutes: ${{ matrix.platform == 'windows-11-arm' && 30 || 360 }}
         env:
           NODE_OPTIONS: --max-old-space-size=4096
         run: pnpm install
@@ -225,6 +228,7 @@ jobs:
 
       - name: Create release
         uses: tauri-apps/tauri-action@v0
+        timeout-minutes: ${{ matrix.platform == 'windows-11-arm' && 120 || 360 }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # 使用之前配置的私钥
